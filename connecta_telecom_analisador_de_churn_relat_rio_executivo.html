@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connecta Telecom — Analisador de Churn & Relatório Executivo</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Chart.js via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.35);
+      border-radius: 9999px;
+    }
+    /* Print styling for Executive Report */
+    @media print {
+      header, nav, #datasetControls, #csvUploadPanel, #tab-overview, #tab-technical, #reportActions {
+        display: none !important;
+      }
+      #tab-report {
+        display: block !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      body {
+        background: #fff !important;
+        color: #111827 !important;
+      }
+    }
+    input[type="range"] {
+      accent-color: #6366f1;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen">
+
+  <!-- Toast de notificação (substitui alert()) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center gap-2">
+    <span id="toastIcon">✓</span>
+    <span id="toastMessage">Ação concluída</span>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <!-- Logo e Título -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-white shadow-md shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-lg sm:text-xl font-bold tracking-tight leading-tight">
+              Connecta Telecom — Analisador de Churn & Relatório Executivo
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              Dashboard interativo de Modelagem Estatística (Regressão Logística, VIF, Odds Ratio & AME)
+            </p>
+          </div>
+        </div>
+
+        <!-- Seletor de Dataset + Tema -->
+        <div id="datasetControls" class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <select id="datasetSelector" aria-label="Selecionar dataset"
+            class="flex-1 sm:flex-none min-w-[240px] rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="connecta">1. Connecta Telecom (Base Sintética - 2.000 clientes)</option>
+            <option value="teste_csv">2. Nova Análise Churn (clientes_churn_teste.csv - 800 clientes)</option>
+            <option value="upload_csv">3. Upload de Arquivo CSV Próprio...</option>
+          </select>
+
+          <button id="themeToggle" type="button" title="Alternar tema claro/escuro"
+            class="p-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+            <!-- Sol (modo escuro ativo) -->
+            <svg id="sunIcon" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <!-- Lua (modo claro ativo) -->
+            <svg id="moonIcon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- Painel de Upload CSV (Exibido quando a Opção 3 é selecionada) -->
+    <section id="csvUploadPanel" class="hidden rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/70 dark:bg-indigo-950/30 p-5 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div>
+          <h2 class="text-base font-semibold text-indigo-900 dark:text-indigo-200">
+            Carregar Base CSV Local (Processamento 100% no Navegador)
+          </h2>
+          <p class="text-xs sm:text-sm text-indigo-700/80 dark:text-indigo-300/80">
+            Selecione um arquivo <code>.csv</code> com uma coluna alvo binária (0/1) para ver estatísticas descritivas, taxa de churn por categoria e relatório executivo automático.
+          </p>
+        </div>
+        <label class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium cursor-pointer shadow-sm transition shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+          </svg>
+          Selecionar Arquivo CSV
+          <input id="csvFileInput" type="file" accept=".csv,text/csv" class="hidden" />
+        </label>
+      </div>
+
+      <!-- Controles pós-leitura do CSV -->
+      <div id="csvMappingControls" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-indigo-200 dark:border-indigo-800/60">
+        <div>
+          <label for="csvTargetCol" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">
+            Coluna Alvo (0/1)
+          </label>
+          <select id="csvTargetCol" class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm"></select>
+        </div>
+        <div>
+          <label for="csvGroupCol" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1">
+            Agrupar Churn por Categoria
+          </label>
+          <select id="csvGroupCol" class="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm"></select>
+        </div>
+        <div class="flex items-end">
+          <button id="btnAnalyzeCsv" type="button" class="w-full px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">
+            Atualizar Análise do CSV
+          </button>
+        </div>
+      </div>
+      <p id="csvStatusMsg" class="text-xs text-slate-600 dark:text-slate-400 hidden"></p>
+    </section>
+
+    <!-- Cartões de KPIs -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+        <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Total de Clientes</p>
+        <p id="kpiTotal" class="mt-1.5 text-2xl font-extrabold tracking-tight">—</p>
+        <p id="kpiTotalSub" class="mt-1 text-[11px] text-slate-500 dark:text-slate-400">Base auditada</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+        <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Taxa Global de Churn</p>
+        <p id="kpiChurn" class="mt-1.5 text-2xl font-extrabold tracking-tight text-rose-600 dark:text-rose-400">—</p>
+        <p id="kpiChurnSub" class="mt-1 text-[11px] text-slate-500 dark:text-slate-400">— cancelamentos</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+        <p class="text-xs font-medium text-slate-500 dark:text-slate-400">ROC-AUC</p>
+        <p id="kpiAuc" class="mt-1.5 text-2xl font-extrabold tracking-tight text-indigo-600 dark:text-indigo-400">—</p>
+        <p id="kpiAucSub" class="mt-1 text-[11px] text-slate-500 dark:text-slate-400">Discriminação</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+        <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Brier Score</p>
+        <p id="kpiBrier" class="mt-1.5 text-2xl font-extrabold tracking-tight text-emerald-600 dark:text-emerald-400">—</p>
+        <p id="kpiBrierSub" class="mt-1 text-[11px] text-slate-500 dark:text-slate-400">Calibração (↓ melhor)</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm col-span-2 sm:col-span-1">
+        <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Pseudo R² (McFadden)</p>
+        <p id="kpiR2" class="mt-1.5 text-2xl font-extrabold tracking-tight text-amber-600 dark:text-amber-400">—</p>
+        <p id="kpiR2Sub" class="mt-1 text-[11px] text-slate-500 dark:text-slate-400">Ajuste logístico</p>
+      </div>
+    </section>
+
+    <!-- Navegação por Abas -->
+    <nav class="flex flex-wrap gap-2 border-b border-slate-200 dark:border-slate-800 pb-3" role="tablist">
+      <button type="button" data-tab="overview"
+        class="tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white shadow-sm transition">
+        Visão Geral & Gráficos
+      </button>
+      <button type="button" data-tab="technical"
+        class="tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+        Tabela Técnica (Odds Ratio & AME)
+      </button>
+      <button type="button" data-tab="report"
+        class="tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+        Relatório Executivo Dinâmico
+      </button>
+    </nav>
+
+    <!-- ABA 1: Visão Geral & Gráficos -->
+    <section id="tab-overview" class="space-y-6">
+      <!-- Linha 1: AME + Rosca -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 id="ameChartTitle" class="text-base font-bold">Impacto Médio no Churn (AME em p.p.)</h2>
+              <p id="ameChartSub" class="text-xs text-slate-500 dark:text-slate-400">
+                Vermelho = aumenta probabilidade de cancelamento | Verde = reduz probabilidade
+              </p>
+            </div>
+          </div>
+          <div class="relative h-72 w-full">
+            <canvas id="ameChart"></canvas>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm flex flex-col">
+          <h2 class="text-base font-bold mb-1">Churn vs Retenção</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Proporção real na base selecionada</p>
+          <div class="relative h-64 w-full flex-1 flex items-center justify-center">
+            <canvas id="pieChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Linha 2: VIF + Simulador de Threshold -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 id="vifChartTitle" class="text-base font-bold">Diagnóstico de Colinearidade (VIF)</h2>
+              <p id="vifChartSub" class="text-xs text-slate-500 dark:text-slate-400">
+                Linha de alerta em VIF = 5.0 (acima disso há mistura entre variáveis)
+              </p>
+            </div>
+          </div>
+          <div class="relative h-72 w-full">
+            <canvas id="vifChart"></canvas>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-base font-bold">Simulador de Corte de Probabilidade (Threshold)</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">
+                Simulação educativa de como Recall, Precisão e Clientes Acionados mudam com a régua
+              </p>
+            </div>
+            <span id="thresholdBadge" class="px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-xs font-bold">
+              Corte: 0.50
+            </span>
+          </div>
+
+          <div class="mb-4">
+            <input id="thresholdSlider" type="range" min="0.20" max="0.80" step="0.05" value="0.50" class="w-full cursor-pointer" />
+            <div class="flex justify-between text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+              <span>0.20 (Mais sensível / captura mais churn)</span>
+              <span>0.50 (Padrão)</span>
+              <span>0.80 (Conservador)</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 mb-4 text-center">
+            <div class="rounded-xl bg-slate-100 dark:bg-slate-800 p-2.5">
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Recall (Churn)</p>
+              <p id="simRecall" class="text-base font-bold text-indigo-600 dark:text-indigo-400">70%</p>
+            </div>
+            <div class="rounded-xl bg-slate-100 dark:bg-slate-800 p-2.5">
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Precisão</p>
+              <p id="simPrecision" class="text-base font-bold text-emerald-600 dark:text-emerald-400">72%</p>
+            </div>
+            <div class="rounded-xl bg-slate-100 dark:bg-slate-800 p-2.5">
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Acionados</p>
+              <p id="simFlagged" class="text-base font-bold text-amber-600 dark:text-amber-400">34%</p>
+            </div>
+          </div>
+
+          <div class="relative h-44 w-full">
+            <canvas id="thresholdChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA 2: Tabela Técnica (Odds Ratio & AME) -->
+    <section id="tab-technical" class="hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+      <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 id="techTableTitle" class="text-base font-bold">Tabela Técnica — Coeficientes Logit, Odds Ratio & AME</h2>
+          <p id="techTableSub" class="text-xs text-slate-500 dark:text-slate-400">
+            Intervalo de confiança de 95% e teste de significância estatística (α = 0.05)
+          </p>
+        </div>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead class="text-xs uppercase tracking-wider bg-slate-50 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 border-b border-slate-200 dark:border-slate-800">
+            <tr>
+              <th class="px-5 py-3.5">Variável / Comparação</th>
+              <th class="px-4 py-3.5 text-right">Beta (log-odds)</th>
+              <th class="px-4 py-3.5 text-right">Odds Ratio (OR)</th>
+              <th class="px-4 py-3.5 text-center">IC 95% (OR)</th>
+              <th class="px-4 py-3.5 text-right">AME (p.p.)</th>
+              <th class="px-4 py-3.5 text-right">p-valor</th>
+              <th class="px-5 py-3.5 text-center">Significância</th>
+            </tr>
+          </thead>
+          <tbody id="technicalTableBody" class="divide-y divide-slate-200 dark:divide-slate-800">
+            <!-- Preenchido via JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ABA 3: Relatório Executivo Dinâmico -->
+    <section id="tab-report" class="hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm">
+      <div id="reportActions" class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-6 border-b border-slate-200 dark:border-slate-800">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Memorando para a Diretoria</span>
+          <h2 class="text-lg font-bold mt-0.5">Relatório Executivo Dinâmico</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button id="btnCopyMarkdown" type="button"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            Copiar em Markdown
+          </button>
+          <button id="btnPrintReport" type="button"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-sm font-medium transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            Imprimir / Salvar PDF
+          </button>
+        </div>
+      </div>
+
+      <article id="executiveReportContent" class="prose prose-slate dark:prose-invert max-w-none space-y-5 text-sm sm:text-base leading-relaxed">
+        <!-- Preenchido dinamicamente via JS -->
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+    Connecta Telecom Analytics Lab • Modelagem Estatística com Regressão Logística, Diagnóstico VIF & Simulação de Retenção
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. DADOS PRÉ-CARREGADOS AUDITADOS
+    // =========================================================================
+    const DATASETS = {
+      connecta: {
+        id: 'connecta',
+        name: 'Connecta Telecom (Base Sintética)',
+        records: 2000,
+        churnRate: 34.95,
+        churnCount: 699,
+        pseudoR2: 0.3681,
+        rocAuc: 0.8794,
+        brierScore: 0.1344,
+        vif: [
+          { label: 'Fatura_Mensal', value: 13.167, status: 'ALTO' },
+          { label: 'Contrato Dois anos', value: 6.064, status: 'ALTO' },
+          { label: 'Contrato Mensal', value: 4.379, status: 'OK' },
+          { label: 'DSL', value: 3.064, status: 'OK' },
+          { label: 'Fibra Óptica', value: 3.063, status: 'OK' },
+          { label: 'Fidelidade_Meses', value: 1.704, status: 'OK' }
+        ],
+        terms: [
+          { name: 'Contrato Mensal (vs Anual)', beta: 4.4118, or: 82.41, icInf: 42.91, icSup: 158.30, ame: 58.7, p: 0.0001 },
+          { name: 'Fibra Óptica (vs Não)', beta: 1.4149, or: 4.12, icInf: 2.63, icSup: 6.43, ame: 18.8, p: 0.0001 },
+          { name: 'Contrato 2 Anos (vs Anual)', beta: -1.1182, or: 0.33, icInf: 0.12, icSup: 0.90, ame: -14.9, p: 0.0303 },
+          { name: 'Fidelidade (mês)', beta: -0.0505, or: 0.95, icInf: 0.94, icSup: 0.96, ame: -0.7, p: 0.0001 },
+          { name: 'Fatura Mensal', beta: 0.0349, or: 1.04, icInf: 1.01, icSup: 1.06, ame: 0.5, p: 0.0041 },
+          { name: 'DSL (vs Não)', beta: -0.0042, or: 1.00, icInf: 0.63, icSup: 1.58, ame: -0.1, p: 0.9860 }
+        ],
+        markdownReport: `# Relatório Executivo — Diagnóstico de Cancelamentos (Churn)
+**Para:** Diretoria Executiva — Connecta Telecom  
+**Base analisada:** 2.000 clientes (taxa geral de cancelamento de 34,95%)  
+**Qualidade do modelo:** ROC-AUC = 0,8794 | Brier Score = 0,1344 | Pseudo R² = 0,3681
+
+## 1. Resumo Executivo
+O cancelamento na Connecta Telecom não é aleatório: ele está fortemente concentrado no **tipo de contrato**, no **tipo de internet** e no **tempo de casa**. Nosso modelo ordena corretamente clientes de maior e menor risco em quase **88% das comparações**.
+
+## 2. Principais Fatores (Efeito Marginal Médio — AME)
+* **Contrato Mensal (vs Anual):** **+58,7 p.p.** na probabilidade média de churn (OR = 82,41). Principal alavanca de risco.
+* **Fibra Óptica (vs Sem Internet):** **+18,8 p.p.** (OR = 4,12). Exige auditoria de preço e suporte técnico.
+* **Contrato 2 Anos (vs Anual):** **-14,9 p.p.** (OR = 0,33). Forte proteção contra evasão.
+* **Fidelidade (por mês adicional):** **-0,7 p.p./mês** (OR = 0,95).
+* **Fatura Mensal:** **+0,5 p.p.** por unidade monetária (OR = 1,04).
+* **Internet DSL (vs Sem Internet):** **-0,1 p.p.** (p = 0,986 — sem evidência estatística de efeito).
+
+## 3. Alerta Técnico de Auditoria (VIF Elevado)
+* **Fatura_Mensal (VIF = 13,167)** e **Contrato Dois anos (VIF = 6,064)** apresentam colinearidade elevada: preço e tipo de contrato variam muito juntos na base.
+* **Recomendação:** não altere tabelas de preço de forma brusca sem um teste A/B controlado prévio.
+
+## 4. Plano de Retenção Recomendado
+1. Migração incentivada de clientes **Mensais** para planos **Anuais / 2 Anos**.
+2. Força-tarefa de qualidade e preço na base de **Fibra Óptica**.
+3. Blindagem de *onboarding* nos primeiros meses de contrato.
+4. Testar régua de acionamento mais sensível (ex.: corte em **0.35–0.40**) para reduzir cancelamentos não capturados.`,
+        htmlReport: `
+          <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-amber-900 dark:text-amber-200 text-sm">
+            <strong>⚠️ Alerta Técnico (VIF Elevado):</strong> <code>Fatura_Mensal</code> (VIF = <strong>13.167</strong>) e <code>Contrato Dois anos</code> (VIF = <strong>6.064</strong>) indicam colinearidade entre preço e contrato. Evite alterar preços sem teste A/B prévio.
+          </div>
+          <h3 class="text-base font-bold pt-2">1. Resumo Executivo</h3>
+          <p>Na base auditada de <strong>2.000 clientes</strong> (taxa global de churn de <strong>34,95%</strong>), o cancelamento é fortemente explicado por tipo de contrato, tecnologia de internet e tempo de fidelidade. O modelo apresenta excelente discriminação (<strong>ROC-AUC = 0,8794</strong>) e boa calibração (<strong>Brier Score = 0,1344</strong>).</p>
+          <h3 class="text-base font-bold pt-2">2. O que mais pesa no cancelamento (AME)</h3>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Contrato Mensal vs Anual:</strong> eleva o risco médio em <strong>+58,7 p.p.</strong> (OR = 82,41 — traduzir sempre em p.p. para a diretoria).</li>
+            <li><strong>Fibra Óptica vs Sem Internet:</strong> eleva o risco médio em <strong>+18,8 p.p.</strong> (OR = 4,12).</li>
+            <li><strong>Contrato de 2 Anos vs Anual:</strong> reduz o risco médio em <strong>-14,9 p.p.</strong> (OR = 0,33).</li>
+            <li><strong>Fidelidade:</strong> cada mês adicional reduz o churn em cerca de <strong>-0,7 p.p.</strong></li>
+            <li><strong>DSL vs Sem Internet:</strong> sem diferença estatística comprovada (<code>p = 0,986</code>).</li>
+          </ul>
+          <h3 class="text-base font-bold pt-2">3. Plano de Retenção Recomendado</h3>
+          <ol class="list-decimal pl-5 space-y-1">
+            <li><strong>Migração incentivada:</strong> priorizar conversão de contratos mensais para anuais/bienais com benefícios de valor agregado.</li>
+            <li><strong>Força-tarefa Fibra Óptica:</strong> auditar chamados técnicos, estabilidade e competitividade de preço.</li>
+            <li><strong>Onboarding nos primeiros meses:</strong> acompanhar de perto clientes novos para atravessar a zona crítica de saída.</li>
+            <li><strong>Ajuste de corte (Threshold):</strong> simular réguas entre <strong>0.35 e 0.40</strong> para capturar mais cancelamentos antecipadamente.</li>
+          </ol>
+        `
+      },
+
+      teste_csv: {
+        id: 'teste_csv',
+        name: 'Nova Análise Churn (clientes_churn_teste.csv)',
+        records: 800,
+        churnRate: 42.38,
+        churnCount: 339,
+        pseudoR2: 0.1644,
+        rocAuc: 0.7350,
+        brierScore: 0.1944,
+        vif: [
+          { label: 'Tipo_Plano Bienal', value: 1.301, status: 'OK' },
+          { label: 'Tipo_Plano Mensal', value: 1.301, status: 'OK' }
+        ],
+        terms: [
+          { name: 'Tipo_Plano Mensal (vs Anual)', beta: 1.6652, or: 5.29, icInf: 3.68, icSup: 7.59, ame: 32.4, p: 0.0001 },
+          { name: 'Tipo_Plano Bienal (vs Anual)', beta: -1.3357, or: 0.26, icInf: 0.12, icSup: 0.55, ame: -26.0, p: 0.0004 }
+        ],
+        markdownReport: `# Relatório Executivo — Nova Análise Churn (clientes_churn_teste.csv)
+**Base analisada:** 800 clientes (taxa geral de cancelamento de 42,38%)  
+**Qualidade do modelo:** ROC-AUC = 0,7350 | Brier Score = 0,1944 | Pseudo R² = 0,1644
+
+## 1. Resumo Executivo
+Na base externa avaliada, o tipo de plano se mostrou um divisor claro de retenção, **sem qualquer problema de colinearidade** (\`VIF = 1,301\`).
+
+## 2. Principais Fatores (AME)
+* **Tipo_Plano Mensal (vs Anual):** **+32,4 p.p.** na probabilidade média de churn (OR = 5,29).
+* **Tipo_Plano Bienal (vs Anual):** **-26,0 p.p.** na probabilidade média de churn (OR = 0,26).
+
+## 3. Alerta de Especificação (Variável Única)
+* Este modelo considerou **apenas \`Tipo_Plano\`** como variável explicativa, o que explica o \`ROC-AUC = 0,7350\` moderado.
+* **Recomendação:** reexecutar a análise incluindo \`Tempo_Casa_Meses\`, \`Fatura_Mensal\` e \`Tecnologia\` para aumentar o poder de discriminação.`,
+        htmlReport: `
+          <div class="p-4 rounded-xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800 text-sky-900 dark:text-sky-200 text-sm">
+            <strong>ℹ️ Alerta de Especificação (Variável Única):</strong> Este modelo incluiu apenas <code>Tipo_Plano</code> na fórmula, por isso o <code>ROC-AUC</code> ficou moderado (<strong>0,7350</strong>). Recomenda-se reexecutar com <code>Tempo_Casa_Meses</code>, <code>Fatura_Mensal</code> e <code>Tecnologia</code>.
+          </div>
+          <h3 class="text-base font-bold pt-2">1. Resumo Executivo</h3>
+          <p>Na amostra externa de <strong>800 clientes</strong> (taxa global de churn de <strong>42,38%</strong>), o diagnóstico de colinearidade está totalmente limpo (<strong>VIF = 1,301</strong>) e confirma o papel protetivo de planos de maior duração.</p>
+          <h3 class="text-base font-bold pt-2">2. Impacto Médio por Plano (AME)</h3>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Plano Mensal vs Anual:</strong> aumenta o risco médio de cancelamento em <strong>+32,4 p.p.</strong> (OR = 5,29; IC 95%: 3,68–7,59).</li>
+            <li><strong>Plano Bienal vs Anual:</strong> reduz o risco médio de cancelamento em <strong>-26,0 p.p.</strong> (OR = 0,26; IC 95%: 0,12–0,55).</li>
+          </ul>
+          <h3 class="text-base font-bold pt-2">3. Próximo Passo Recomendado</h3>
+          <p>Reajustar o modelo logístico no CLI incluindo todas as colunas numéricas e categóricas do arquivo <code>clientes_churn_teste.csv</code> para elevar a precisão da priorização de retenção.</p>
+        `
+      }
+    };
+
+    // Estado atual
+    let currentDatasetKey = 'connecta';
+    let uploadedCsvRows = [];
+    let uploadedCsvHeaders = [];
+    let customDatasetObj = null;
+
+    // Instâncias dos gráficos Chart.js
+    let ameChartInstance = null;
+    let vifChartInstance = null;
+    let pieChartInstance = null;
+    let thresholdChartInstance = null;
+
+    // =========================================================================
+    // 2. UTILITÁRIOS DE UI (TOAST, TEMA, FORMATADORES)
+    // =========================================================================
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    function isDarkMode() {
+      return document.documentElement.classList.contains('dark');
+    }
+
+    function getChartColors() {
+      const dark = isDarkMode();
+      return {
+        text: dark ? '#cbd5e1' : '#334155',
+        grid: dark ? 'rgba(148, 163, 184, 0.14)' : 'rgba(100, 116, 139, 0.16)',
+        border: dark ? '#0f172a' : '#ffffff'
+      };
+    }
+
+    function getActiveDataset() {
+      if (currentDatasetKey === 'upload_csv' && customDatasetObj) {
+        return customDatasetObj;
+      }
+      return DATASETS[currentDatasetKey] || DATASETS.connecta;
+    }
+
+    // =========================================================================
+    // 3. RENDERIZAÇÃO DE KPIs, TABELA TÉCNICA E RELATÓRIO
+    // =========================================================================
+    function renderKPIs(ds) {
+      document.getElementById('kpiTotal').textContent = ds.records.toLocaleString('pt-BR');
+      document.getElementById('kpiChurn').textContent = `${ds.churnRate.toFixed(2).replace('.', ',')}%`;
+      document.getElementById('kpiChurnSub').textContent = `${ds.churnCount.toLocaleString('pt-BR')} cancelamentos`;
+      document.getElementById('kpiAuc').textContent = ds.rocAuc !== null ? ds.rocAuc.toFixed(4).replace('.', ',') : 'N/D';
+      document.getElementById('kpiBrier').textContent = ds.brierScore !== null ? ds.brierScore.toFixed(4).replace('.', ',') : 'N/D';
+      document.getElementById('kpiR2').textContent = ds.pseudoR2 !== null ? ds.pseudoR2.toFixed(4).replace('.', ',') : 'N/D';
+    }
+
+    function renderTechnicalTable(ds) {
+      const tbody = document.getElementById('technicalTableBody');
+      tbody.innerHTML = '';
+
+      if (ds.isCustomCsv) {
+        document.getElementById('techTableTitle').textContent = `Resumo por Categoria — ${ds.groupCol}`;
+        document.getElementById('techTableSub').textContent = 'Estatísticas descritivas calculadas no navegador a partir do CSV enviado';
+        ds.terms.forEach(row => {
+          const tr = document.createElement('tr');
+          tr.className = 'hover:bg-slate-50 dark:hover:bg-slate-800/50 transition';
+          tr.innerHTML = `
+            <td class="px-5 py-3 font-medium">${row.name}</td>
+            <td class="px-4 py-3 text-right font-mono text-xs">${row.count} clientes</td>
+            <td class="px-4 py-3 text-right font-semibold">${row.churnRate.toFixed(2)}%</td>
+            <td class="px-4 py-3 text-center text-xs text-slate-500">—</td>
+            <td class="px-4 py-3 text-right font-semibold ${row.diff >= 0 ? 'text-rose-500' : 'text-emerald-500'}">
+              ${row.diff >= 0 ? '+' : ''}${row.diff.toFixed(1)} p.p.
+            </td>
+            <td class="px-4 py-3 text-right text-xs text-slate-500">vs média</td>
+            <td class="px-5 py-3 text-center">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300">
+                Descritivo
+              </span>
+            </td>
+          `;
+          tbody.appendChild(tr);
+        });
+        return;
+      }
+
+      document.getElementById('techTableTitle').textContent = 'Tabela Técnica — Coeficientes Logit, Odds Ratio & AME';
+      document.getElementById('techTableSub').textContent = 'Intervalo de confiança de 95% e teste de significância estatística (α = 0.05)';
+
+      ds.terms.forEach(t => {
+        const isSig = t.p < 0.05;
+        const ameClass = t.ame >= 0 ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400';
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-50 dark:hover:bg-slate-800/50 transition';
+        tr.innerHTML = `
+          <td class="px-5 py-3.5 font-medium">${t.name}</td>
+          <td class="px-4 py-3.5 text-right font-mono text-xs">${t.beta.toFixed(4)}</td>
+          <td class="px-4 py-3.5 text-right font-bold">${t.or.toFixed(2)}</td>
+          <td class="px-4 py-3.5 text-center font-mono text-xs text-slate-500 dark:text-slate-400">[${t.icInf.toFixed(2)}, ${t.icSup.toFixed(2)}]</td>
+          <td class="px-4 py-3.5 text-right font-bold ${ameClass}">${t.ame > 0 ? '+' : ''}${t.ame.toFixed(1)} p.p.</td>
+          <td class="px-4 py-3.5 text-right font-mono text-xs">${t.p < 0.001 ? '< 0.001' : t.p.toFixed(3)}</td>
+          <td class="px-5 py-3.5 text-center">
+            ${isSig
+              ? '<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">Significativo</span>'
+              : '<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300">Não signif.</span>'
+            }
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderExecutiveReport(ds) {
+      document.getElementById('executiveReportContent').innerHTML = ds.htmlReport;
+    }
+
+    // =========================================================================
+    // 4. GRÁFICOS (CHART.JS)
+    // =========================================================================
+    function renderCharts(ds) {
+      const c = getChartColors();
+
+      // Destroi gráficos anteriores
+      if (ameChartInstance) ameChartInstance.destroy();
+      if (vifChartInstance) vifChartInstance.destroy();
+      if (pieChartInstance) pieChartInstance.destroy();
+
+      // 4.1 Gráfico AME (ou diferença de churn no CSV customizado)
+      const ameLabels = ds.terms.map(t => t.name);
+      const ameValues = ds.isCustomCsv ? ds.terms.map(t => Number(t.diff.toFixed(1))) : ds.terms.map(t => t.ame);
+      const ameColors = ameValues.map(v => v >= 0 ? 'rgba(244, 63, 94, 0.85)' : 'rgba(16, 185, 129, 0.85)');
+
+      document.getElementById('ameChartTitle').textContent = ds.isCustomCsv
+        ? `Diferença de Churn vs Média Geral (${ds.groupCol})`
+        : 'Impacto Médio no Churn (AME em p.p.)';
+
+      ameChartInstance = new Chart(document.getElementById('ameChart'), {
+        type: 'bar',
+        data: {
+          labels: ameLabels,
+          datasets: [{
+            label: 'Impacto (p.p.)',
+            data: ameValues,
+            backgroundColor: ameColors,
+            borderRadius: 6,
+            borderSkipped: false
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: ctx => ` ${ctx.raw > 0 ? '+' : ''}${ctx.raw} p.p.`
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { color: c.grid },
+              ticks: { color: c.text, callback: v => `${v > 0 ? '+' : ''}${v} p.p.` }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: c.text, font: { size: 11 } }
+            }
+          }
+        }
+      });
+
+      // 4.2 Gráfico Rosca: Churn vs Retenção
+      const retained = ds.records - ds.churnCount;
+      pieChartInstance = new Chart(document.getElementById('pieChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Retidos (0)', 'Churn (1)'],
+          datasets: [{
+            data: [retained, ds.churnCount],
+            backgroundColor: ['rgba(99, 102, 241, 0.85)', 'rgba(244, 63, 94, 0.85)'],
+            borderColor: c.border,
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '64%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { color: c.text, padding: 14, font: { size: 12 } }
+            },
+            tooltip: {
+              callbacks: {
+                label: ctx => {
+                  const pct = ((ctx.raw / ds.records) * 100).toFixed(2);
+                  return ` ${ctx.label}: ${ctx.raw.toLocaleString('pt-BR')} (${pct}%)`;
+                }
+              }
+            }
+          }
+        }
+      });
+
+      // 4.3 Gráfico VIF (com linha de corte 5.0)
+      const vifLabels = ds.isCustomCsv ? ds.terms.map(t => t.name) : ds.vif.map(v => v.label);
+      const vifValues = ds.isCustomCsv ? ds.terms.map(t => Number(t.churnRate.toFixed(1))) : ds.vif.map(v => v.value);
+      const vifColors = ds.isCustomCsv
+        ? vifValues.map(() => 'rgba(99, 102, 241, 0.82)')
+        : vifValues.map(v => v > 10 ? 'rgba(239, 68, 68, 0.85)' : v > 5 ? 'rgba(245, 158, 11, 0.85)' : 'rgba(16, 185, 129, 0.82)');
+
+      document.getElementById('vifChartTitle').textContent = ds.isCustomCsv
+        ? `Taxa de Churn (%) por ${ds.groupCol}`
+        : 'Diagnóstico de Colinearidade (VIF)';
+      document.getElementById('vifChartSub').textContent = ds.isCustomCsv
+        ? 'Distribuição percentual real de cancelamento dentro de cada categoria'
+        : 'Linha tracejada em VIF = 5.0 (acima disso há alerta de colinearidade)';
+
+      const vifDatasets = [{
+        label: ds.isCustomCsv ? 'Churn (%)' : 'VIF',
+        data: vifValues,
+        backgroundColor: vifColors,
+        borderRadius: 6
+      }];
+
+      if (!ds.isCustomCsv) {
+        vifDatasets.push({
+          type: 'line',
+          label: 'Limite VIF = 5.0',
+          data: vifLabels.map(() => 5.0),
+          borderColor: '#f59e0b',
+          borderWidth: 2,
+          borderDash: [6, 4],
+          pointRadius: 0,
+          fill: false
+        });
+      }
+
+      vifChartInstance = new Chart(document.getElementById('vifChart'), {
+        type: 'bar',
+        data: { labels: vifLabels, datasets: vifDatasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: !ds.isCustomCsv, labels: { color: c.text, font: { size: 11 } } }
+          },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: c.text, font: { size: 11 } } },
+            y: {
+              beginAtZero: true,
+              grid: { color: c.grid },
+              ticks: { color: c.text, callback: v => ds.isCustomCsv ? `${v}%` : v }
+            }
+          }
+        }
+      });
+
+      updateThresholdSimulation();
+    }
+
+    // 4.4 Simulador interativo de Threshold (Corte de Probabilidade)
+    function updateThresholdSimulation() {
+      const ds = getActiveDataset();
+      const t = parseFloat(document.getElementById('thresholdSlider').value);
+      document.getElementById('thresholdBadge').textContent = `Corte: ${t.toFixed(2)}`;
+
+      // Curva educativa baseada no ROC-AUC aproximado do dataset selecionado
+      const baseAuc = ds.rocAuc || 0.78;
+      const recall = Math.max(12, Math.min(98, Math.round((1 - Math.pow(t, 1.35)) * 100 * (baseAuc / 0.85))));
+      const precision = Math.max(28, Math.min(96, Math.round((32 + t * 72) * (baseAuc / 0.85))));
+      const flagged = Math.max(8, Math.min(88, Math.round((ds.churnRate * (recall / 100)) / (precision / 100))));
+
+      document.getElementById('simRecall').textContent = `${recall}%`;
+      document.getElementById('simPrecision').textContent = `${precision}%`;
+      document.getElementById('simFlagged').textContent = `${flagged}%`;
+
+      const c = getChartColors();
+      if (thresholdChartInstance) thresholdChartInstance.destroy();
+
+      thresholdChartInstance = new Chart(document.getElementById('thresholdChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Recall (Captura Churn)', 'Precisão', 'Clientes Acionados'],
+          datasets: [{
+            data: [recall, precision, flagged],
+            backgroundColor: [
+              'rgba(99, 102, 241, 0.85)',
+              'rgba(16, 185, 129, 0.85)',
+              'rgba(245, 158, 11, 0.85)'
+            ],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: c.text, font: { size: 11 } } },
+            y: {
+              beginAtZero: true,
+              max: 100,
+              grid: { color: c.grid },
+              ticks: { color: c.text, callback: v => `${v}%` }
+            }
+          }
+        }
+      });
+    }
+
+    function renderAll() {
+      const ds = getActiveDataset();
+      renderKPIs(ds);
+      renderCharts(ds);
+      renderTechnicalTable(ds);
+      renderExecutiveReport(ds);
+    }
+
+    // =========================================================================
+    // 5. UPLOAD E ANÁLISE REAL DE CSV NO NAVEGADOR (FileReader)
+    // =========================================================================
+    function parseCSV(text) {
+      const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+      if (lines.length < 2) return { headers: [], rows: [] };
+      const sep = lines[0].includes(';') && !lines[0].includes(',') ? ';' : ',';
+      const headers = lines[0].split(sep).map(h => h.trim().replace(/^"|"$/g, ''));
+      const rows = lines.slice(1).map(line => {
+        const vals = line.split(sep).map(v => v.trim().replace(/^"|"$/g, ''));
+        const obj = {};
+        headers.forEach((h, i) => obj[h] = vals[i] ?? '');
+        return obj;
+      });
+      return { headers, rows };
+    }
+
+    document.getElementById('csvFileInput').addEventListener('change', function (e) {
+      const file = e.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function (evt) {
+        const parsed = parseCSV(evt.target.result);
+        const status = document.getElementById('csvStatusMsg');
+        if (!parsed.headers.length || !parsed.rows.length) {
+          status.textContent = 'Não foi possível ler linhas válidas neste CSV.';
+          status.classList.remove('hidden');
+          return;
+        }
+        uploadedCsvHeaders = parsed.headers;
+        uploadedCsvRows = parsed.rows;
+
+        const targetSel = document.getElementById('csvTargetCol');
+        const groupSel = document.getElementById('csvGroupCol');
+        targetSel.innerHTML = uploadedCsvHeaders.map(h => `<option value="${h}">${h}</option>`).join('');
+        groupSel.innerHTML = uploadedCsvHeaders.map(h => `<option value="${h}">${h}</option>`).join('');
+
+        // Pré-seleciona Churn se existir
+        const churnGuess = uploadedCsvHeaders.find(h => h.toLowerCase().includes('churn'));
+        if (churnGuess) targetSel.value = churnGuess;
+
+        document.getElementById('csvMappingControls').classList.remove('hidden');
+        status.textContent = `Arquivo "${file.name}" carregado: ${uploadedCsvRows.length} linhas e ${uploadedCsvHeaders.length} colunas.`;
+        status.classList.remove('hidden');
+        analyzeUploadedCsv();
+      };
+      reader.readAsText(file, 'UTF-8');
+    });
+
+    function analyzeUploadedCsv() {
+      const targetCol = document.getElementById('csvTargetCol').value;
+      const groupCol = document.getElementById('csvGroupCol').value;
+
+      let total = 0;
+      let churnCount = 0;
+      const groups = {};
+
+      uploadedCsvRows.forEach(row => {
+        const rawTarget = String(row[targetCol]).trim().toLowerCase();
+        let y = null;
+        if (['1', 'sim', 'yes', 'true'].includes(rawTarget)) y = 1;
+        else if (['0', 'não', 'nao', 'no', 'false'].includes(rawTarget)) y = 0;
+        if (y === null) return;
+
+        total++;
+        churnCount += y;
+
+        const gVal = row[groupCol] || '(Vazio)';
+        if (!groups[gVal]) groups[gVal] = { count: 0, churn: 0 };
+        groups[gVal].count++;
+        groups[gVal].churn += y;
+      });
+
+      if (total === 0) {
+        showToast('Selecione uma coluna alvo binária (0/1 ou Sim/Não).');
+        return;
+      }
+
+      const globalRate = (churnCount / total) * 100;
+      const terms = Object.keys(groups)
+        .map(k => {
+          const rate = (groups[k].churn / groups[k].count) * 100;
+          return {
+            name: k,
+            count: groups[k].count,
+            churnRate: rate,
+            diff: rate - globalRate
+          };
+        })
+        .sort((a, b) => b.diff - a.diff)
+        .slice(0, 12);
+
+      const topRisk = terms[0];
+      customDatasetObj = {
+        id: 'upload_csv',
+        isCustomCsv: true,
+        groupCol,
+        name: `CSV Local (${targetCol} vs ${groupCol})`,
+        records: total,
+        churnCount,
+        churnRate: globalRate,
+        rocAuc: null,
+        brierScore: null,
+        pseudoR2: null,
+        vif: [],
+        terms,
+        markdownReport: `# Relatório Executivo — Análise de CSV Local\n**Coluna alvo:** ${targetCol} | **Agrupamento:** ${groupCol}\n**Registros válidos:** ${total} | **Taxa global de churn:** ${globalRate.toFixed(2)}%\n\n## Principais Achados\n` +
+          terms.map(t => `* **${t.name}:** ${t.churnRate.toFixed(2)}% de churn (${t.diff >= 0 ? '+' : ''}${t.diff.toFixed(1)} p.p. vs média)`).join('\n'),
+        htmlReport: `
+          <div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200 text-sm">
+            <strong>✓ CSV processado localmente:</strong> <strong>${total.toLocaleString('pt-BR')}</strong> registros válidos lidos com sucesso no navegador.
+          </div>
+          <h3 class="text-base font-bold pt-2">1. Visão Geral</h3>
+          <p>A taxa global de <strong>${targetCol}</strong> na base enviada é de <strong>${globalRate.toFixed(2)}%</strong> (${churnCount} ocorrências).</p>
+          <h3 class="text-base font-bold pt-2">2. Destaque por ${groupCol}</h3>
+          <p>O segmento com maior risco relativo é <strong>${topRisk.name}</strong> (${topRisk.churnRate.toFixed(2)}% de churn, <strong>${topRisk.diff >= 0 ? '+' : ''}${topRisk.diff.toFixed(1)} p.p.</strong> em relação à média geral).</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Nota: para estimação multivariada completa (Odds Ratio, AME e VIF), rode o arquivo no script Python <code>churn_cli.py</code>.</p>
+        `
+      };
+
+      renderAll();
+      showToast('CSV analisado com sucesso!');
+    }
+
+    document.getElementById('btnAnalyzeCsv').addEventListener('click', analyzeUploadedCsv);
+
+    // =========================================================================
+    // 6. EVENTOS DE NAVEGAÇÃO, SELETOR, TEMA, COPIAR E IMPRIMIR
+    // =========================================================================
+    document.getElementById('datasetSelector').addEventListener('change', function (e) {
+      currentDatasetKey = e.target.value;
+      const uploadPanel = document.getElementById('csvUploadPanel');
+      if (currentDatasetKey === 'upload_csv') {
+        uploadPanel.classList.remove('hidden');
+        if (customDatasetObj) renderAll();
+      } else {
+        uploadPanel.classList.add('hidden');
+        renderAll();
+      }
+    });
+
+    document.getElementById('thresholdSlider').addEventListener('input', updateThresholdSimulation);
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-tab');
+        // Atualiza estilo dos botões
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.className = 'tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition';
+        });
+        btn.className = 'tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white shadow-sm transition';
+
+        // Alterna painéis
+        document.getElementById('tab-overview').classList.toggle('hidden', target !== 'overview');
+        document.getElementById('tab-technical').classList.toggle('hidden', target !== 'technical');
+        document.getElementById('tab-report').classList.toggle('hidden', target !== 'report');
+      });
+    });
+
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      renderCharts(getActiveDataset());
+    });
+
+    document.getElementById('btnCopyMarkdown').addEventListener('click', () => {
+      const ds = getActiveDataset();
+      const textarea = document.createElement('textarea');
+      textarea.value = ds.markdownReport;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Relatório em Markdown copiado!');
+      } catch (err) {
+        showToast('Não foi possível copiar o texto.');
+      }
+      document.body.removeChild(textarea);
+    });
+
+    document.getElementById('btnPrintReport').addEventListener('click', () => {
+      window.print();
+    });
+
+    // Inicialização
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAll();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1801 @@
+ID_Cliente,Fidelidade_Meses,Tipo_Contrato,Servico_Internet,Fatura_Mensal,Prob_Estimada,Churn
+1,62,Anual,Não,47.51,0.005,0
+2,13,Dois anos,Fibra Óptica,61.67,0.0969,0
+3,2,Mensal,Fibra Óptica,78.25,0.9761,1
+4,47,Mensal,Fibra Óptica,87.57,0.8561,1
+5,27,Mensal,Fibra Óptica,69.97,0.9092,1
+6,34,Dois anos,Fibra Óptica,95.26,0.0831,0
+7,6,Mensal,DSL,84.18,0.9462,1
+8,27,Dois anos,Fibra Óptica,71.27,0.0651,0
+9,47,Mensal,Fibra Óptica,87.63,0.8563,1
+10,26,Dois anos,Fibra Óptica,74.08,0.0727,0
+11,60,Mensal,Fibra Óptica,87.9,0.7627,0
+12,57,Mensal,Fibra Óptica,99.22,0.8312,1
+13,51,Anual,Não,37.38,0.0066,0
+14,66,Mensal,Fibra Óptica,104.29,0.784,1
+15,52,Mensal,DSL,83.01,0.6523,1
+16,13,Mensal,Não,46.22,0.7372,1
+17,62,Mensal,Não,72.79,0.3416,0
+18,48,Dois anos,Fibra Óptica,90.25,0.0393,0
+19,8,Anual,Fibra Óptica,76.13,0.3473,1
+20,22,Anual,Fibra Óptica,80.19,0.2313,0
+21,12,Mensal,DSL,80.66,0.9235,1
+22,70,Mensal,Fibra Óptica,89.61,0.6749,0
+23,53,Dois anos,DSL,58.06,0.0064,0
+24,67,Dois anos,Fibra Óptica,93.47,0.0175,0
+25,21,Anual,Fibra Óptica,88.47,0.2797,1
+26,46,Anual,DSL,63.71,0.0275,0
+27,44,Mensal,DSL,93.28,0.7808,1
+28,55,Mensal,Fibra Óptica,90.36,0.8129,1
+29,9,Mensal,Fibra Óptica,95.09,0.978,1
+30,38,Mensal,Fibra Óptica,95.32,0.9175,1
+31,47,Mensal,Fibra Óptica,85.37,0.8492,0
+32,60,Anual,Fibra Óptica,87.99,0.0557,0
+33,48,Mensal,DSL,54.67,0.5282,0
+34,33,Dois anos,Fibra Óptica,89.08,0.0754,0
+35,34,Mensal,DSL,75.01,0.7847,0
+36,25,Anual,Fibra Óptica,91.42,0.2564,0
+37,12,Mensal,Fibra Óptica,78.9,0.9625,1
+38,21,Anual,Fibra Óptica,80.36,0.2407,0
+39,11,Mensal,Fibra Óptica,73.81,0.9596,1
+40,17,Mensal,DSL,64.67,0.8642,1
+41,62,Anual,Fibra Óptica,96.39,0.062,0
+42,38,Dois anos,DSL,69.82,0.0175,0
+43,7,Anual,DSL,75.59,0.1984,0
+44,32,Mensal,Fibra Óptica,99.56,0.9428,1
+45,20,Mensal,Fibra Óptica,89.34,0.9579,1
+46,48,Mensal,Fibra Óptica,70.16,0.7858,1
+47,60,Mensal,DSL,92.1,0.6159,1
+48,1,Mensal,Fibra Óptica,86.41,0.9813,1
+49,34,Dois anos,DSL,92.99,0.0371,0
+50,33,Mensal,Fibra Óptica,107.18,0.9501,1
+51,72,Mensal,DSL,87.11,0.4432,0
+52,27,Mensal,Não,51.39,0.6198,1
+53,12,Mensal,DSL,67.89,0.8976,1
+54,15,Mensal,Fibra Óptica,77.3,0.9553,1
+55,35,Mensal,Fibra Óptica,85.04,0.9086,1
+56,43,Mensal,Fibra Óptica,91.63,0.8886,1
+57,24,Anual,Fibra Óptica,73.0,0.1859,0
+58,32,Dois anos,Fibra Óptica,77.38,0.06,0
+59,48,Mensal,Fibra Óptica,102.65,0.8921,1
+60,22,Mensal,Fibra Óptica,79.24,0.9413,1
+61,70,Anual,DSL,72.92,0.0111,0
+62,16,Mensal,DSL,68.45,0.8801,1
+63,68,Mensal,DSL,81.74,0.4574,0
+64,63,Mensal,Fibra Óptica,87.1,0.7317,1
+65,69,Dois anos,Fibra Óptica,82.71,0.0122,0
+66,58,Anual,Não,27.83,0.0037,0
+67,39,Mensal,Fibra Óptica,89.57,0.9018,1
+68,44,Mensal,Fibra Óptica,98.18,0.8996,1
+69,15,Dois anos,Fibra Óptica,82.99,0.1424,0
+70,25,Mensal,Fibra Óptica,98.65,0.9576,1
+71,34,Mensal,Não,41.04,0.4735,1
+72,69,Anual,Não,53.2,0.0041,0
+73,58,Anual,Fibra Óptica,89.61,0.0633,0
+74,41,Mensal,DSL,73.31,0.7139,1
+75,43,Mensal,Fibra Óptica,94.88,0.8964,1
+76,32,Mensal,DSL,74.64,0.799,1
+77,31,Dois anos,Não,31.54,0.0055,0
+78,65,Mensal,DSL,94.71,0.5739,1
+79,1,Mensal,Fibra Óptica,98.97,0.9863,1
+80,23,Anual,Fibra Óptica,71.43,0.1872,1
+81,30,Dois anos,Não,44.81,0.008,0
+82,51,Anual,Não,41.7,0.0074,0
+83,30,Mensal,DSL,81.04,0.837,1
+84,23,Mensal,Não,41.49,0.6067,0
+85,6,Mensal,Fibra Óptica,74.93,0.9688,1
+86,19,Anual,Fibra Óptica,86.23,0.2878,0
+87,8,Mensal,Não,41.0,0.7579,0
+88,51,Dois anos,Fibra Óptica,85.73,0.0306,0
+89,31,Dois anos,Fibra Óptica,75.99,0.0607,0
+90,17,Anual,Fibra Óptica,71.54,0.2355,0
+91,39,Mensal,Fibra Óptica,68.21,0.8433,1
+92,36,Dois anos,Fibra Óptica,89.74,0.0669,0
+93,35,Anual,DSL,71.52,0.0551,0
+94,42,Anual,DSL,50.51,0.0241,0
+95,46,Mensal,Fibra Óptica,82.72,0.8468,1
+96,14,Anual,Fibra Óptica,78.47,0.2973,1
+97,12,Anual,DSL,76.1,0.1647,1
+98,53,Mensal,DSL,84.05,0.6473,1
+99,71,Mensal,Fibra Óptica,104.15,0.7399,1
+100,40,Mensal,DSL,78.92,0.7508,1
+101,33,Anual,DSL,68.01,0.0555,0
+102,45,Mensal,Fibra Óptica,93.4,0.8834,1
+103,3,Anual,Fibra Óptica,82.48,0.4423,1
+104,27,Mensal,Fibra Óptica,83.62,0.9337,1
+105,26,Anual,Fibra Óptica,64.3,0.143,0
+106,31,Mensal,Fibra Óptica,93.04,0.9363,1
+107,54,Dois anos,DSL,66.11,0.0075,0
+108,36,Mensal,DSL,61.03,0.7001,0
+109,62,Anual,Não,47.11,0.005,0
+110,34,Mensal,Não,60.48,0.5939,1
+111,3,Anual,Fibra Óptica,70.51,0.3703,0
+112,49,Mensal,DSL,73.94,0.6333,0
+113,58,Mensal,Fibra Óptica,90.31,0.7898,1
+114,42,Dois anos,Fibra Óptica,73.81,0.0349,0
+115,68,Mensal,Fibra Óptica,89.97,0.6975,1
+116,30,Mensal,Fibra Óptica,87.49,0.9307,1
+117,58,Anual,DSL,80.38,0.0236,0
+118,1,Mensal,Fibra Óptica,85.2,0.9808,1
+119,3,Anual,Fibra Óptica,86.24,0.4655,0
+120,58,Dois anos,Fibra Óptica,82.58,0.0204,0
+121,63,Mensal,Não,56.15,0.2459,0
+122,38,Dois anos,Fibra Óptica,66.7,0.0353,0
+123,55,Mensal,DSL,81.75,0.6115,1
+124,24,Mensal,DSL,80.3,0.8705,1
+125,53,Mensal,Fibra Óptica,94.23,0.8405,1
+126,36,Mensal,DSL,83.73,0.8046,0
+127,22,Anual,Fibra Óptica,92.56,0.2907,0
+128,7,Mensal,DSL,70.69,0.9228,1
+129,13,Dois anos,Fibra Óptica,80.59,0.1469,0
+130,66,Anual,Fibra Óptica,107.36,0.067,0
+131,32,Mensal,Fibra Óptica,82.99,0.916,0
+132,72,Anual,Fibra Óptica,94.58,0.0376,0
+133,26,Mensal,Não,65.16,0.707,1
+134,5,Anual,DSL,57.54,0.1479,0
+135,19,Dois anos,DSL,78.46,0.0521,0
+136,26,Anual,Fibra Óptica,84.17,0.2152,0
+137,51,Mensal,DSL,71.64,0.597,0
+138,53,Mensal,Fibra Óptica,99.23,0.8565,1
+139,54,Anual,Fibra Óptica,95.29,0.0863,0
+140,23,Mensal,Não,44.52,0.6246,0
+141,28,Dois anos,DSL,65.51,0.0252,0
+142,41,Mensal,Fibra Óptica,88.73,0.8909,1
+143,44,Mensal,DSL,71.49,0.6738,1
+144,30,Anual,Fibra Óptica,87.45,0.1972,0
+145,14,Dois anos,DSL,69.81,0.0533,0
+146,56,Mensal,Fibra Óptica,87.49,0.794,1
+147,38,Mensal,DSL,74.01,0.7458,1
+148,70,Mensal,Não,75.21,0.273,0
+149,69,Dois anos,DSL,76.18,0.0047,0
+150,64,Dois anos,Fibra Óptica,73.04,0.0122,0
+151,70,Mensal,Fibra Óptica,104.01,0.7484,1
+152,45,Mensal,Fibra Óptica,82.29,0.8516,1
+153,22,Dois anos,Fibra Óptica,65.0,0.0704,0
+154,12,Anual,Fibra Óptica,80.18,0.327,0
+155,8,Mensal,DSL,82.26,0.9383,1
+156,69,Mensal,Fibra Óptica,105.34,0.7634,1
+157,20,Anual,Fibra Óptica,94.86,0.3234,0
+158,2,Anual,Não,46.26,0.0802,0
+159,3,Mensal,Fibra Óptica,82.11,0.9772,1
+160,22,Mensal,Não,53.14,0.6841,0
+161,71,Anual,Fibra Óptica,107.08,0.0531,0
+162,21,Anual,Fibra Óptica,100.37,0.3433,1
+163,8,Anual,Fibra Óptica,65.96,0.2922,1
+164,49,Anual,DSL,74.21,0.0309,0
+165,5,Anual,Não,33.58,0.0521,0
+166,36,Anual,Fibra Óptica,93.52,0.1765,0
+167,7,Mensal,DSL,76.0,0.9318,1
+168,7,Mensal,Fibra Óptica,85.94,0.975,1
+169,26,Mensal,Fibra Óptica,83.02,0.9357,1
+170,1,Anual,Fibra Óptica,82.63,0.467,0
+171,62,Mensal,Fibra Óptica,95.06,0.7774,1
+172,44,Dois anos,Fibra Óptica,83.85,0.0405,0
+173,68,Mensal,Fibra Óptica,95.54,0.726,0
+174,36,Anual,DSL,72.04,0.0533,0
+175,41,Mensal,Fibra Óptica,92.15,0.899,1
+176,44,Mensal,Fibra Óptica,99.87,0.9033,1
+177,34,Mensal,Fibra Óptica,65.95,0.8661,0
+178,41,Mensal,Não,49.82,0.4446,0
+179,42,Mensal,Fibra Óptica,87.83,0.8839,1
+180,65,Mensal,Fibra Óptica,99.2,0.7703,0
+181,22,Dois anos,Fibra Óptica,86.18,0.1139,0
+182,67,Mensal,DSL,82.6,0.4748,0
+183,13,Mensal,Fibra Óptica,87.55,0.9682,1
+184,14,Mensal,DSL,66.73,0.8856,1
+185,19,Mensal,DSL,78.58,0.8911,1
+186,68,Anual,Fibra Óptica,107.25,0.0611,0
+187,18,Mensal,DSL,75.65,0.8887,1
+188,57,Mensal,Não,56.92,0.3072,0
+189,42,Mensal,Fibra Óptica,96.01,0.9033,1
+190,47,Anual,Fibra Óptica,82.21,0.087,0
+191,6,Dois anos,DSL,52.66,0.0511,0
+192,48,Mensal,Fibra Óptica,85.76,0.8442,1
+193,6,Mensal,DSL,71.19,0.927,1
+194,40,Mensal,Não,58.21,0.5088,0
+195,57,Mensal,Fibra Óptica,97.36,0.8246,1
+196,67,Mensal,DSL,77.7,0.4443,1
+197,72,Anual,Fibra Óptica,96.99,0.0399,0
+198,17,Mensal,DSL,68.54,0.8752,1
+199,56,Anual,Fibra Óptica,91.53,0.0725,0
+200,44,Mensal,Fibra Óptica,87.5,0.8728,1
+201,53,Mensal,Não,57.15,0.3509,0
+202,59,Anual,Fibra Óptica,80.74,0.0491,0
+203,35,Mensal,DSL,60.43,0.707,0
+204,10,Dois anos,Fibra Óptica,80.83,0.1667,0
+205,57,Anual,DSL,85.28,0.0278,0
+206,45,Anual,Fibra Óptica,82.48,0.0955,0
+207,10,Mensal,Fibra Óptica,63.51,0.9506,1
+208,30,Mensal,Fibra Óptica,99.8,0.9481,1
+209,11,Anual,DSL,65.65,0.1374,0
+210,56,Mensal,Fibra Óptica,115.26,0.8853,1
+211,25,Dois anos,Fibra Óptica,91.94,0.1139,0
+212,5,Dois anos,DSL,54.62,0.056,0
+213,21,Mensal,DSL,71.86,0.8628,1
+214,44,Anual,Fibra Óptica,90.8,0.12,0
+215,43,Anual,DSL,64.74,0.0324,0
+216,62,Mensal,Fibra Óptica,109.66,0.8342,0
+217,26,Mensal,Não,55.03,0.652,1
+218,46,Mensal,DSL,69.79,0.6426,0
+219,69,Mensal,Fibra Óptica,109.22,0.7805,1
+220,24,Anual,DSL,55.36,0.0619,0
+221,3,Anual,Fibra Óptica,84.4,0.4541,0
+222,48,Mensal,Fibra Óptica,81.8,0.8308,1
+223,44,Dois anos,DSL,75.42,0.0151,0
+224,25,Mensal,DSL,65.77,0.8167,1
+225,41,Mensal,Fibra Óptica,87.03,0.8867,1
+226,49,Mensal,DSL,80.11,0.6683,1
+227,59,Mensal,Não,58.22,0.2939,1
+228,10,Dois anos,Fibra Óptica,79.55,0.1623,0
+229,34,Anual,Fibra Óptica,85.66,0.1624,0
+230,21,Mensal,Fibra Óptica,79.33,0.944,1
+231,25,Dois anos,DSL,60.87,0.0259,0
+232,3,Dois anos,Fibra Óptica,74.9,0.1944,0
+233,31,Mensal,DSL,76.78,0.8148,1
+234,7,Anual,Fibra Óptica,74.32,0.3479,0
+235,67,Dois anos,Fibra Óptica,93.11,0.0173,0
+236,40,Mensal,Não,47.57,0.4426,1
+237,31,Anual,DSL,62.0,0.0528,0
+238,17,Anual,Fibra Óptica,72.73,0.2409,0
+239,68,Mensal,Fibra Óptica,87.69,0.6853,0
+240,38,Mensal,DSL,65.84,0.7051,0
+241,71,Mensal,DSL,75.04,0.3818,1
+242,48,Dois anos,DSL,79.87,0.014,0
+243,72,Dois anos,DSL,71.29,0.0036,0
+244,64,Mensal,Fibra Óptica,111.72,0.8279,1
+245,54,Anual,Fibra Óptica,71.85,0.0499,0
+246,26,Anual,Fibra Óptica,90.01,0.2409,0
+247,56,Mensal,Fibra Óptica,100.28,0.8414,1
+248,23,Mensal,Fibra Óptica,73.1,0.9291,1
+249,62,Mensal,DSL,80.84,0.5237,1
+250,23,Anual,Não,43.87,0.0291,0
+251,6,Mensal,DSL,72.73,0.9296,1
+252,9,Anual,Fibra Óptica,74.1,0.3253,0
+253,33,Anual,DSL,72.06,0.0611,0
+254,48,Dois anos,Fibra Óptica,91.95,0.0409,0
+255,21,Anual,Não,32.75,0.0244,0
+256,60,Mensal,Fibra Óptica,91.37,0.778,1
+257,19,Mensal,Fibra Óptica,92.93,0.9631,1
+258,35,Anual,Fibra Óptica,76.19,0.1273,0
+259,25,Mensal,Fibra Óptica,96.4,0.9552,1
+260,41,Mensal,Não,51.54,0.4553,1
+261,14,Mensal,DSL,78.81,0.9128,1
+262,70,Mensal,Fibra Óptica,69.48,0.5565,0
+263,67,Mensal,Fibra Óptica,104.78,0.7779,1
+264,51,Mensal,DSL,81.7,0.6558,1
+265,39,Mensal,DSL,81.16,0.7698,1
+266,54,Dois anos,Não,37.5,0.0021,0
+267,34,Mensal,DSL,89.26,0.8388,0
+268,65,Dois anos,Não,39.01,0.0013,0
+269,5,Mensal,DSL,77.44,0.9397,1
+270,16,Anual,Fibra Óptica,80.27,0.2867,0
+271,33,Mensal,Não,32.95,0.4353,1
+272,47,Anual,Fibra Óptica,92.45,0.1096,0
+273,51,Dois anos,Fibra Óptica,83.75,0.0292,0
+274,52,Mensal,DSL,70.7,0.5797,0
+275,68,Anual,DSL,72.93,0.0122,0
+276,61,Mensal,DSL,103.87,0.6723,0
+277,66,Anual,DSL,67.91,0.0119,0
+278,25,Mensal,Fibra Óptica,97.62,0.9565,1
+279,51,Mensal,DSL,75.85,0.622,1
+280,50,Mensal,DSL,78.81,0.6503,0
+281,44,Mensal,Fibra Óptica,100.6,0.9049,1
+282,44,Anual,DSL,78.48,0.0431,0
+283,38,Mensal,Fibra Óptica,94.66,0.9163,1
+284,30,Mensal,Fibra Óptica,80.49,0.9185,1
+285,10,Anual,Fibra Óptica,82.4,0.3612,1
+286,8,Mensal,Fibra Óptica,87.53,0.9748,1
+287,1,Dois anos,Fibra Óptica,68.84,0.1859,0
+288,26,Anual,Fibra Óptica,73.12,0.1722,0
+289,27,Anual,DSL,77.91,0.0913,0
+290,70,Mensal,Fibra Óptica,86.23,0.6561,1
+291,18,Mensal,Fibra Óptica,93.47,0.9652,1
+292,16,Mensal,Fibra Óptica,80.22,0.9564,1
+293,4,Anual,DSL,68.78,0.1943,0
+294,9,Mensal,Não,28.07,0.6835,0
+295,48,Mensal,Fibra Óptica,100.6,0.8871,0
+296,27,Anual,Não,40.11,0.022,0
+297,45,Mensal,DSL,67.58,0.6409,1
+298,8,Mensal,DSL,87.35,0.9453,1
+299,55,Mensal,Fibra Óptica,93.69,0.8252,1
+300,20,Mensal,DSL,73.6,0.8732,0
+301,5,Mensal,Fibra Óptica,86.41,0.9775,1
+302,66,Mensal,Fibra Óptica,102.83,0.7778,1
+303,26,Dois anos,Fibra Óptica,73.95,0.0725,1
+304,23,Anual,Fibra Óptica,96.68,0.3022,0
+305,4,Mensal,DSL,61.58,0.9166,1
+306,43,Anual,Fibra Óptica,80.92,0.1006,0
+307,21,Mensal,Não,49.69,0.6757,0
+308,18,Anual,Fibra Óptica,100.5,0.3772,0
+309,49,Mensal,Fibra Óptica,88.67,0.8475,1
+310,49,Anual,Fibra Óptica,90.52,0.0963,0
+311,11,Dois anos,Fibra Óptica,72.14,0.133,0
+312,10,Dois anos,Fibra Óptica,69.14,0.1299,0
+313,18,Mensal,Fibra Óptica,89.94,0.9621,1
+314,57,Mensal,Fibra Óptica,107.76,0.8591,1
+315,20,Mensal,Fibra Óptica,75.91,0.942,1
+316,31,Mensal,Fibra Óptica,91.88,0.9346,1
+317,10,Mensal,Fibra Óptica,90.69,0.9743,1
+318,14,Mensal,DSL,68.68,0.8904,1
+319,48,Dois anos,DSL,63.99,0.0094,0
+320,55,Mensal,Fibra Óptica,86.91,0.7994,1
+321,63,Mensal,Fibra Óptica,91.69,0.7537,1
+322,40,Anual,Fibra Óptica,80.08,0.1122,0
+323,20,Anual,Fibra Óptica,90.18,0.2983,0
+324,32,Mensal,Não,44.43,0.5187,1
+325,12,Mensal,Fibra Óptica,89.06,0.9707,1
+326,18,Mensal,DSL,82.67,0.9049,1
+327,35,Anual,Fibra Óptica,75.49,0.1253,0
+328,57,Mensal,DSL,70.17,0.517,0
+329,19,Anual,Não,41.9,0.0334,0
+330,27,Mensal,DSL,68.03,0.8107,0
+331,3,Anual,DSL,71.44,0.2128,0
+332,4,Dois anos,DSL,65.91,0.0763,0
+333,40,Mensal,Fibra Óptica,94.15,0.9075,0
+334,70,Anual,Fibra Óptica,101.48,0.0487,0
+335,42,Mensal,Não,49.08,0.4283,1
+336,3,Mensal,DSL,69.65,0.9338,1
+337,42,Mensal,DSL,86.38,0.7674,0
+338,9,Mensal,Fibra Óptica,107.56,0.9838,1
+339,50,Mensal,DSL,73.56,0.6199,1
+340,34,Anual,DSL,65.51,0.05,0
+341,27,Anual,DSL,81.21,0.0983,0
+342,15,Anual,Não,41.64,0.04,0
+343,13,Dois anos,Não,23.74,0.0107,0
+344,25,Mensal,Não,52.77,0.65,1
+345,33,Dois anos,Fibra Óptica,80.31,0.0614,0
+346,41,Dois anos,Fibra Óptica,83.17,0.0457,1
+347,50,Mensal,Fibra Óptica,101.83,0.8804,1
+348,69,Mensal,Fibra Óptica,92.36,0.6999,0
+349,3,Mensal,DSL,63.98,0.9245,1
+350,68,Anual,Fibra Óptica,84.22,0.0353,0
+351,41,Mensal,Fibra Óptica,102.83,0.9208,1
+352,6,Mensal,Não,48.36,0.8055,0
+353,63,Dois anos,Fibra Óptica,62.26,0.0098,0
+354,62,Anual,DSL,82.18,0.0204,0
+355,21,Mensal,DSL,76.04,0.8747,1
+356,13,Anual,Fibra Óptica,55.43,0.1997,1
+357,22,Mensal,Fibra Óptica,103.11,0.9668,1
+358,59,Mensal,DSL,95.75,0.6484,0
+359,67,Mensal,Fibra Óptica,97.47,0.7447,1
+360,22,Mensal,Não,54.23,0.6899,0
+361,35,Dois anos,DSL,61.15,0.0163,0
+362,52,Anual,DSL,67.4,0.0227,0
+363,13,Mensal,DSL,81.22,0.921,1
+364,52,Mensal,Fibra Óptica,89.8,0.8319,1
+365,17,Mensal,Fibra Óptica,83.24,0.9575,1
+366,62,Mensal,DSL,83.71,0.5416,1
+367,10,Anual,Fibra Óptica,67.35,0.2797,0
+368,71,Mensal,Fibra Óptica,93.05,0.6831,1
+369,52,Anual,Não,54.81,0.0097,0
+370,20,Mensal,Fibra Óptica,71.61,0.9358,1
+371,59,Anual,Fibra Óptica,87.43,0.0575,0
+372,46,Mensal,Fibra Óptica,88.51,0.8647,1
+373,35,Mensal,Fibra Óptica,83.28,0.9048,1
+374,54,Mensal,Fibra Óptica,82.46,0.7891,0
+375,50,Dois anos,Não,34.4,0.0024,0
+376,6,Anual,Fibra Óptica,72.63,0.3493,1
+377,17,Mensal,Fibra Óptica,79.45,0.9535,1
+378,48,Mensal,Fibra Óptica,90.11,0.858,0
+379,30,Mensal,Fibra Óptica,85.52,0.9274,1
+380,24,Anual,Fibra Óptica,72.83,0.1852,1
+381,40,Dois anos,Fibra Óptica,83.96,0.0488,0
+382,12,Anual,DSL,66.33,0.1338,0
+383,71,Anual,Não,38.0,0.0026,0
+384,40,Mensal,Fibra Óptica,100.27,0.9196,1
+385,1,Anual,Fibra Óptica,76.26,0.4277,0
+386,34,Mensal,Fibra Óptica,95.12,0.9306,1
+387,54,Anual,DSL,65.14,0.0196,0
+388,42,Mensal,Não,41.92,0.3851,1
+389,37,Anual,Fibra Óptica,84.81,0.1412,0
+390,47,Mensal,DSL,67.42,0.6176,0
+391,2,Mensal,DSL,77.18,0.947,1
+392,36,Mensal,DSL,93.45,0.84,1
+393,29,Mensal,Fibra Óptica,95.88,0.9456,1
+394,66,Mensal,Fibra Óptica,95.9,0.7464,1
+395,43,Anual,Fibra Óptica,82.0,0.103,0
+396,13,Anual,Fibra Óptica,72.81,0.2781,0
+397,62,Mensal,Fibra Óptica,93.21,0.7693,1
+398,21,Anual,Fibra Óptica,74.28,0.214,1
+399,72,Anual,Fibra Óptica,85.41,0.0302,0
+400,26,Dois anos,Fibra Óptica,90.37,0.1054,0
+401,62,Dois anos,DSL,65.86,0.0051,0
+402,56,Dois anos,Não,50.79,0.0027,0
+403,53,Dois anos,DSL,76.82,0.0102,0
+404,47,Dois anos,Fibra Óptica,83.76,0.0352,0
+405,2,Dois anos,DSL,61.76,0.0757,0
+406,15,Dois anos,Fibra Óptica,78.24,0.1285,0
+407,63,Mensal,Fibra Óptica,88.05,0.7364,0
+408,54,Mensal,Fibra Óptica,91.61,0.8247,1
+409,34,Dois anos,Fibra Óptica,86.16,0.0674,0
+410,56,Mensal,Fibra Óptica,82.28,0.7719,0
+411,48,Dois anos,DSL,62.18,0.009,0
+412,56,Dois anos,DSL,71.78,0.0078,0
+413,39,Anual,Não,50.07,0.016,0
+414,6,Mensal,DSL,69.49,0.9241,1
+415,30,Anual,Não,40.4,0.0193,0
+416,16,Dois anos,Fibra Óptica,80.62,0.1298,1
+417,63,Mensal,DSL,81.92,0.5185,0
+418,65,Dois anos,Não,46.18,0.0016,0
+419,15,Anual,DSL,65.11,0.1148,0
+420,64,Dois anos,Fibra Óptica,88.59,0.0179,0
+421,24,Mensal,Fibra Óptica,83.05,0.9413,1
+422,15,Dois anos,DSL,69.74,0.0509,0
+423,20,Mensal,Fibra Óptica,99.14,0.9667,1
+424,40,Anual,Fibra Óptica,83.31,0.1205,0
+425,18,Dois anos,Não,22.0,0.0081,0
+426,19,Mensal,Fibra Óptica,76.79,0.9457,1
+427,51,Mensal,Fibra Óptica,99.63,0.8691,1
+428,30,Dois anos,DSL,54.72,0.0176,0
+429,51,Anual,DSL,75.42,0.029,0
+430,2,Mensal,Fibra Óptica,73.17,0.973,1
+431,8,Dois anos,DSL,64.53,0.0618,0
+432,21,Anual,Fibra Óptica,82.84,0.2522,0
+433,27,Dois anos,DSL,63.08,0.0249,0
+434,20,Anual,Fibra Óptica,78.04,0.2388,1
+435,29,Mensal,Fibra Óptica,92.81,0.9415,1
+436,67,Anual,Fibra Óptica,79.76,0.0332,0
+437,34,Mensal,Fibra Óptica,92.94,0.927,1
+438,43,Mensal,Fibra Óptica,89.56,0.8834,1
+439,57,Mensal,Fibra Óptica,108.88,0.8625,1
+440,13,Mensal,DSL,52.2,0.8495,1
+441,11,Mensal,DSL,71.68,0.91,1
+442,31,Mensal,Fibra Óptica,83.31,0.9202,1
+443,45,Mensal,DSL,80.55,0.7117,1
+444,36,Mensal,Fibra Óptica,98.88,0.9305,1
+445,9,Anual,DSL,51.1,0.1086,0
+446,46,Mensal,DSL,88.83,0.7432,0
+447,67,Mensal,Fibra Óptica,92.01,0.718,1
+448,39,Mensal,DSL,72.79,0.7306,1
+449,65,Mensal,Fibra Óptica,89.25,0.7234,1
+450,31,Mensal,Não,29.05,0.4349,0
+451,29,Mensal,Não,44.55,0.5552,0
+452,23,Mensal,Fibra Óptica,76.59,0.9347,1
+453,38,Mensal,DSL,59.75,0.6726,1
+454,42,Mensal,Fibra Óptica,101.65,0.9149,1
+455,8,Mensal,DSL,79.16,0.9337,1
+456,71,Anual,Não,53.35,0.0038,0
+457,12,Mensal,DSL,61.37,0.8817,1
+458,40,Mensal,Fibra Óptica,101.22,0.9213,1
+459,23,Anual,Fibra Óptica,82.86,0.2346,0
+460,64,Anual,Não,47.06,0.0045,0
+461,47,Anual,Fibra Óptica,78.89,0.0806,0
+462,2,Anual,Fibra Óptica,79.25,0.4342,0
+463,2,Mensal,Fibra Óptica,82.14,0.9783,1
+464,15,Dois anos,DSL,57.39,0.0379,0
+465,60,Anual,Fibra Óptica,85.51,0.0525,0
+466,63,Dois anos,Fibra Óptica,90.97,0.0198,0
+467,40,Mensal,DSL,79.99,0.7558,0
+468,42,Mensal,Fibra Óptica,103.46,0.9184,1
+469,47,Dois anos,Fibra Óptica,79.66,0.0318,0
+470,36,Mensal,DSL,63.35,0.7121,1
+471,37,Dois anos,Fibra Óptica,81.95,0.0533,0
+472,27,Anual,Fibra Óptica,67.94,0.1484,0
+473,36,Mensal,DSL,66.08,0.7259,1
+474,22,Anual,Fibra Óptica,91.11,0.2833,1
+475,54,Mensal,Fibra Óptica,108.07,0.8765,1
+476,49,Anual,Não,50.94,0.0102,0
+477,52,Anual,DSL,72.73,0.0259,0
+478,27,Anual,Fibra Óptica,79.82,0.1899,0
+479,29,Mensal,Fibra Óptica,90.09,0.9376,1
+480,32,Mensal,DSL,73.99,0.7964,1
+481,44,Mensal,DSL,78.59,0.7115,0
+482,56,Anual,Fibra Óptica,80.81,0.0564,0
+483,1,Dois anos,Fibra Óptica,75.83,0.2138,0
+484,69,Mensal,Fibra Óptica,83.74,0.6528,0
+485,63,Mensal,Não,40.88,0.1821,1
+486,72,Dois anos,DSL,80.9,0.0046,0
+487,20,Mensal,Não,74.35,0.802,0
+488,35,Anual,DSL,69.89,0.053,0
+489,40,Dois anos,DSL,65.53,0.0143,0
+490,10,Anual,Não,51.89,0.064,0
+491,26,Mensal,DSL,60.6,0.7887,1
+492,2,Anual,Fibra Óptica,64.14,0.3447,0
+493,9,Mensal,Fibra Óptica,92.02,0.9763,1
+494,36,Mensal,DSL,87.16,0.8177,1
+495,23,Dois anos,Não,43.36,0.0108,0
+496,6,Anual,Fibra Óptica,77.25,0.3759,0
+497,61,Mensal,DSL,94.89,0.6211,1
+498,9,Anual,Fibra Óptica,74.95,0.33,1
+499,17,Mensal,DSL,69.82,0.8786,1
+500,17,Anual,Fibra Óptica,76.95,0.2607,0
+501,38,Anual,Fibra Óptica,74.05,0.1069,1
+502,72,Anual,DSL,72.92,0.0101,0
+503,3,Anual,DSL,61.36,0.1737,0
+504,12,Mensal,DSL,69.07,0.9003,1
+505,24,Mensal,Fibra Óptica,93.38,0.954,1
+506,8,Mensal,DSL,64.08,0.9062,1
+507,1,Mensal,Fibra Óptica,95.55,0.9851,1
+508,66,Mensal,Fibra Óptica,93.04,0.7326,0
+509,17,Mensal,Fibra Óptica,77.5,0.9513,1
+510,45,Mensal,Fibra Óptica,81.97,0.8506,1
+511,64,Mensal,DSL,75.7,0.4677,0
+512,54,Dois anos,Não,41.79,0.0024,0
+513,4,Mensal,Fibra Óptica,88.31,0.9795,1
+514,26,Mensal,Fibra Óptica,89.75,0.9451,1
+515,4,Anual,Fibra Óptica,88.58,0.4681,0
+516,68,Mensal,DSL,75.95,0.4218,0
+517,34,Mensal,Fibra Óptica,96.06,0.9321,1
+518,71,Mensal,DSL,81.59,0.4211,1
+519,29,Dois anos,Fibra Óptica,84.92,0.0817,0
+520,41,Mensal,DSL,68.87,0.6908,1
+521,5,Mensal,DSL,76.73,0.9387,1
+522,72,Mensal,Fibra Óptica,87.86,0.6435,0
+523,62,Anual,Fibra Óptica,108.93,0.083,0
+524,37,Dois anos,DSL,50.71,0.0114,0
+525,17,Mensal,DSL,66.85,0.8705,1
+526,32,Dois anos,Fibra Óptica,79.0,0.0623,0
+527,32,Anual,Fibra Óptica,97.32,0.2222,0
+528,57,Dois anos,DSL,83.81,0.01,0
+529,22,Dois anos,Fibra Óptica,69.01,0.0772,0
+530,47,Dois anos,DSL,77.26,0.0137,0
+531,59,Mensal,Fibra Óptica,81.76,0.7431,1
+532,15,Dois anos,DSL,77.03,0.0604,0
+533,56,Anual,Não,43.74,0.0061,0
+534,38,Mensal,Fibra Óptica,95.92,0.9186,0
+535,15,Mensal,Não,48.8,0.7311,1
+536,2,Mensal,Não,36.71,0.7895,1
+537,64,Mensal,Fibra Óptica,96.14,0.7652,1
+538,64,Mensal,Fibra Óptica,99.3,0.7791,1
+539,5,Mensal,DSL,58.44,0.9064,0
+540,40,Mensal,DSL,78.78,0.7502,1
+541,7,Mensal,Fibra Óptica,84.0,0.9738,1
+542,4,Mensal,Fibra Óptica,77.82,0.9735,1
+543,5,Mensal,Fibra Óptica,94.36,0.9815,1
+544,68,Dois anos,Fibra Óptica,79.93,0.0119,0
+545,37,Anual,Fibra Óptica,69.94,0.1018,0
+546,72,Anual,Fibra Óptica,97.34,0.0402,0
+547,56,Dois anos,DSL,59.37,0.0057,0
+548,54,Mensal,DSL,78.65,0.6045,1
+549,8,Dois anos,Fibra Óptica,66.83,0.1343,1
+550,32,Anual,DSL,79.46,0.0759,0
+551,41,Mensal,Fibra Óptica,92.99,0.9009,1
+552,43,Anual,Fibra Óptica,92.13,0.1289,0
+553,10,Mensal,Fibra Óptica,80.45,0.9671,1
+554,1,Mensal,Fibra Óptica,75.54,0.9757,1
+555,45,Mensal,Fibra Óptica,91.35,0.878,1
+556,8,Dois anos,DSL,64.97,0.0624,0
+557,68,Mensal,Fibra Óptica,101.91,0.7565,1
+558,24,Anual,Fibra Óptica,96.28,0.2901,0
+559,67,Mensal,DSL,82.82,0.4761,0
+560,30,Mensal,Não,63.71,0.6577,1
+561,31,Mensal,Fibra Óptica,79.7,0.9133,1
+562,55,Mensal,DSL,74.8,0.5695,0
+563,65,Anual,Fibra Óptica,80.92,0.0374,0
+564,13,Mensal,Fibra Óptica,87.83,0.9684,1
+565,32,Anual,Fibra Óptica,75.37,0.1417,0
+566,9,Mensal,Fibra Óptica,90.23,0.9752,1
+567,51,Mensal,Não,53.24,0.3505,0
+568,51,Mensal,Fibra Óptica,95.48,0.8568,1
+569,11,Dois anos,Fibra Óptica,78.74,0.1532,0
+570,64,Mensal,DSL,76.87,0.4749,0
+571,71,Anual,DSL,84.4,0.0141,0
+572,64,Mensal,DSL,98.47,0.6082,1
+573,58,Mensal,Fibra Óptica,99.31,0.8247,1
+574,54,Mensal,Fibra Óptica,95.47,0.8382,1
+575,21,Anual,Fibra Óptica,86.9,0.2718,0
+576,71,Mensal,DSL,75.64,0.3853,1
+577,23,Dois anos,DSL,54.84,0.0245,0
+578,38,Anual,Fibra Óptica,79.18,0.1198,1
+579,51,Anual,Fibra Óptica,91.61,0.0905,0
+580,56,Mensal,Fibra Óptica,97.14,0.8307,0
+581,24,Mensal,Não,62.62,0.7137,0
+582,31,Mensal,Fibra Óptica,77.24,0.9083,1
+583,35,Dois anos,Fibra Óptica,85.42,0.0633,0
+584,26,Mensal,DSL,85.48,0.8742,0
+585,24,Mensal,DSL,61.8,0.8089,1
+586,66,Mensal,DSL,87.91,0.5199,1
+587,18,Mensal,DSL,76.58,0.8909,1
+588,32,Dois anos,Fibra Óptica,80.14,0.064,0
+589,11,Mensal,DSL,56.48,0.8737,1
+590,54,Mensal,Fibra Óptica,87.5,0.8093,1
+591,59,Anual,Fibra Óptica,96.17,0.0706,0
+592,36,Mensal,DSL,83.62,0.8041,1
+593,5,Dois anos,DSL,57.87,0.0605,0
+594,9,Anual,Não,37.78,0.048,0
+595,19,Mensal,Fibra Óptica,99.22,0.9683,1
+596,10,Mensal,DSL,71.68,0.9139,1
+597,17,Mensal,Não,52.49,0.7303,1
+598,37,Mensal,Não,57.56,0.5406,0
+599,43,Mensal,Fibra Óptica,75.66,0.8426,1
+600,51,Anual,Fibra Óptica,115.11,0.1519,0
+601,68,Mensal,Fibra Óptica,101.92,0.7566,1
+602,54,Anual,Fibra Óptica,105.34,0.1083,1
+603,35,Mensal,Fibra Óptica,84.28,0.907,1
+604,25,Anual,Fibra Óptica,68.48,0.1627,1
+605,63,Anual,Fibra Óptica,94.89,0.0572,0
+606,1,Mensal,Fibra Óptica,70.09,0.9722,1
+607,53,Anual,Fibra Óptica,82.01,0.0664,0
+608,39,Mensal,Fibra Óptica,90.75,0.9044,1
+609,36,Anual,Fibra Óptica,73.26,0.1144,0
+610,14,Mensal,Não,47.57,0.7344,1
+611,21,Mensal,Fibra Óptica,87.88,0.9543,1
+612,24,Dois anos,Fibra Óptica,76.43,0.0838,0
+613,3,Dois anos,DSL,54.06,0.0605,0
+614,41,Mensal,Fibra Óptica,103.57,0.9221,1
+615,41,Mensal,Fibra Óptica,92.03,0.8987,1
+616,29,Mensal,DSL,75.55,0.8245,1
+617,65,Mensal,Não,59.76,0.2449,0
+618,34,Mensal,Fibra Óptica,83.97,0.9103,1
+619,6,Mensal,Não,43.07,0.7839,1
+620,4,Mensal,Fibra Óptica,105.58,0.9866,1
+621,27,Mensal,DSL,67.48,0.8086,1
+622,14,Mensal,DSL,85.15,0.9246,1
+623,63,Dois anos,Fibra Óptica,69.81,0.0118,0
+624,61,Anual,Fibra Óptica,91.16,0.0574,1
+625,70,Anual,Fibra Óptica,86.18,0.0337,0
+626,37,Anual,Fibra Óptica,87.37,0.1491,1
+627,36,Mensal,Fibra Óptica,96.54,0.9266,1
+628,64,Anual,Fibra Óptica,94.78,0.0545,0
+629,46,Dois anos,Fibra Óptica,75.63,0.0303,0
+630,62,Dois anos,Fibra Óptica,75.96,0.0144,0
+631,15,Mensal,DSL,75.87,0.9026,0
+632,14,Dois anos,Fibra Óptica,87.79,0.1642,0
+633,5,Anual,Fibra Óptica,84.65,0.432,1
+634,29,Mensal,Fibra Óptica,102.16,0.9531,1
+635,57,Mensal,DSL,72.42,0.5311,0
+636,38,Mensal,DSL,66.86,0.7105,0
+637,40,Mensal,Fibra Óptica,87.87,0.8935,1
+638,8,Mensal,Fibra Óptica,94.43,0.9787,1
+639,10,Anual,DSL,61.01,0.1296,0
+640,7,Mensal,DSL,59.72,0.9009,1
+641,27,Mensal,Fibra Óptica,96.4,0.9509,1
+642,61,Mensal,Fibra Óptica,90.03,0.7636,0
+643,54,Mensal,Fibra Óptica,87.53,0.8094,1
+644,60,Anual,Fibra Óptica,77.31,0.0432,0
+645,22,Mensal,DSL,76.66,0.8711,1
+646,28,Anual,DSL,68.16,0.0698,0
+647,70,Anual,Fibra Óptica,99.21,0.0461,0
+648,51,Dois anos,DSL,64.0,0.0082,0
+649,50,Mensal,Não,54.99,0.3716,1
+650,38,Mensal,Fibra Óptica,101.65,0.9287,1
+651,8,Mensal,DSL,61.29,0.9001,1
+652,54,Mensal,Fibra Óptica,110.83,0.8838,0
+653,27,Mensal,Fibra Óptica,90.75,0.9439,1
+654,23,Anual,DSL,64.89,0.0808,0
+655,53,Mensal,DSL,82.66,0.6393,1
+656,35,Mensal,DSL,77.02,0.7851,0
+657,13,Mensal,Não,43.79,0.7253,1
+658,65,Mensal,Fibra Óptica,97.4,0.7623,1
+659,29,Anual,Fibra Óptica,90.47,0.2175,0
+660,59,Mensal,DSL,93.92,0.6378,0
+661,30,Mensal,Fibra Óptica,100.4,0.9488,1
+662,23,Anual,Fibra Óptica,94.7,0.2918,0
+663,58,Mensal,DSL,86.13,0.6033,1
+664,64,Anual,DSL,74.89,0.0155,0
+665,23,Mensal,Fibra Óptica,79.85,0.9395,1
+666,29,Anual,Fibra Óptica,81.78,0.1828,0
+667,40,Mensal,Fibra Óptica,85.96,0.8888,1
+668,50,Mensal,DSL,83.79,0.678,1
+669,37,Anual,Não,24.22,0.0093,0
+670,52,Mensal,DSL,74.56,0.603,0
+671,60,Anual,Fibra Óptica,93.99,0.0641,0
+672,29,Dois anos,Fibra Óptica,82.96,0.0781,0
+673,61,Mensal,Fibra Óptica,98.81,0.8009,1
+674,60,Mensal,Fibra Óptica,98.47,0.8072,1
+675,71,Anual,Não,39.13,0.0027,0
+676,34,Mensal,Fibra Óptica,102.75,0.942,1
+677,61,Anual,Fibra Óptica,97.17,0.0661,0
+678,70,Mensal,Fibra Óptica,108.24,0.7678,1
+679,68,Mensal,DSL,82.98,0.4652,1
+680,68,Mensal,Fibra Óptica,93.59,0.7162,0
+681,29,Anual,Fibra Óptica,91.52,0.222,0
+682,65,Anual,Fibra Óptica,84.84,0.0411,0
+683,32,Anual,Fibra Óptica,74.71,0.1396,0
+684,66,Dois anos,Fibra Óptica,69.51,0.0101,0
+685,59,Dois anos,Fibra Óptica,77.43,0.0172,0
+686,11,Mensal,Não,44.57,0.7477,0
+687,10,Anual,Não,26.56,0.035,0
+688,47,Mensal,Fibra Óptica,77.41,0.8219,0
+689,18,Mensal,DSL,66.02,0.8625,1
+690,54,Anual,Fibra Óptica,96.82,0.0894,0
+691,57,Mensal,Fibra Óptica,91.57,0.8027,1
+692,39,Mensal,Fibra Óptica,93.48,0.9101,1
+693,57,Mensal,Fibra Óptica,84.64,0.7738,0
+694,39,Anual,Fibra Óptica,86.34,0.1343,0
+695,42,Dois anos,DSL,70.41,0.0147,0
+696,15,Anual,DSL,53.02,0.0875,0
+697,43,Anual,Não,41.22,0.0106,0
+698,12,Mensal,Não,42.86,0.7302,1
+699,45,Mensal,Fibra Óptica,95.42,0.8885,1
+700,57,Mensal,DSL,72.84,0.5337,1
+701,56,Anual,DSL,56.81,0.0145,0
+702,11,Mensal,Fibra Óptica,81.07,0.9661,0
+703,57,Mensal,Fibra Óptica,107.06,0.857,1
+704,53,Dois anos,Fibra Óptica,95.38,0.0352,0
+705,11,Mensal,Fibra Óptica,80.92,0.9659,1
+706,6,Anual,DSL,55.5,0.1358,1
+707,47,Mensal,DSL,67.69,0.6192,1
+708,30,Dois anos,Fibra Óptica,75.77,0.0632,0
+709,36,Mensal,DSL,76.04,0.7726,1
+710,2,Anual,Fibra Óptica,85.35,0.472,0
+711,18,Dois anos,Fibra Óptica,92.4,0.1539,1
+712,48,Anual,Fibra Óptica,84.92,0.0886,0
+713,46,Mensal,Fibra Óptica,108.06,0.9124,1
+714,22,Dois anos,DSL,71.65,0.0386,0
+715,25,Anual,Não,40.26,0.0243,0
+716,34,Anual,Fibra Óptica,71.51,0.1198,0
+717,25,Mensal,Fibra Óptica,87.81,0.9451,1
+718,21,Anual,Fibra Óptica,96.06,0.3194,1
+719,23,Dois anos,Fibra Óptica,76.75,0.0882,0
+720,38,Anual,DSL,84.74,0.0656,0
+721,40,Mensal,Fibra Óptica,81.61,0.8776,1
+722,48,Dois anos,Não,59.28,0.0049,0
+723,18,Mensal,DSL,67.12,0.8658,0
+724,13,Mensal,Não,38.31,0.6971,1
+725,23,Dois anos,Não,33.76,0.0085,0
+726,56,Anual,DSL,66.95,0.0186,0
+727,61,Mensal,Fibra Óptica,81.1,0.721,1
+728,57,Mensal,DSL,70.49,0.519,1
+729,29,Dois anos,Fibra Óptica,58.48,0.0439,0
+730,68,Dois anos,Fibra Óptica,97.38,0.0184,0
+731,42,Mensal,Fibra Óptica,97.17,0.9058,1
+732,28,Mensal,Fibra Óptica,84.07,0.9314,1
+733,43,Mensal,Fibra Óptica,84.96,0.871,1
+734,63,Mensal,Fibra Óptica,108.0,0.8214,1
+735,32,Mensal,Não,40.68,0.4953,0
+736,7,Mensal,Fibra Óptica,93.71,0.9793,1
+737,23,Anual,Fibra Óptica,94.23,0.2894,0
+738,72,Mensal,Fibra Óptica,103.73,0.7285,1
+739,34,Mensal,DSL,74.44,0.7823,1
+740,16,Anual,Não,47.22,0.0436,0
+741,64,Mensal,Fibra Óptica,94.55,0.758,0
+742,27,Mensal,Fibra Óptica,99.11,0.954,1
+743,24,Anual,Fibra Óptica,76.73,0.2004,0
+744,7,Mensal,Não,62.31,0.8483,1
+745,69,Mensal,Fibra Óptica,104.03,0.7574,1
+746,61,Anual,Fibra Óptica,87.98,0.0532,0
+747,29,Mensal,Fibra Óptica,100.11,0.9508,1
+748,35,Anual,DSL,78.17,0.0644,0
+749,19,Mensal,Fibra Óptica,84.87,0.9552,1
+750,70,Dois anos,DSL,61.13,0.0031,0
+751,67,Mensal,DSL,68.99,0.3915,0
+752,11,Dois anos,DSL,54.04,0.042,0
+753,18,Anual,Fibra Óptica,79.4,0.2633,0
+754,65,Dois anos,DSL,68.62,0.0047,0
+755,16,Mensal,Não,68.05,0.8074,0
+756,26,Mensal,DSL,72.95,0.8356,1
+757,59,Mensal,Fibra Óptica,96.3,0.8062,1
+758,18,Dois anos,Fibra Óptica,72.52,0.0997,0
+759,61,Mensal,Fibra Óptica,108.36,0.8363,1
+760,48,Mensal,Fibra Óptica,80.52,0.8262,1
+761,14,Mensal,Fibra Óptica,89.33,0.9681,1
+762,3,Dois anos,Fibra Óptica,74.33,0.1922,0
+763,13,Mensal,Fibra Óptica,85.88,0.9668,1
+764,38,Mensal,DSL,75.8,0.7542,1
+765,70,Mensal,Fibra Óptica,92.13,0.6885,1
+766,35,Anual,Fibra Óptica,75.3,0.1248,0
+767,10,Mensal,Fibra Óptica,95.69,0.9773,1
+768,4,Mensal,DSL,81.48,0.9476,1
+769,14,Mensal,Fibra Óptica,93.09,0.9708,1
+770,32,Mensal,Fibra Óptica,101.63,0.9456,1
+771,32,Mensal,DSL,75.93,0.8041,1
+772,22,Anual,DSL,46.33,0.0548,0
+773,45,Dois anos,Fibra Óptica,73.61,0.0302,0
+774,18,Mensal,Fibra Óptica,92.22,0.9641,1
+775,19,Anual,Não,22.0,0.0206,0
+776,67,Mensal,Fibra Óptica,97.89,0.7467,1
+777,39,Mensal,DSL,78.61,0.7583,1
+778,44,Mensal,Fibra Óptica,95.17,0.8926,1
+779,42,Mensal,DSL,66.56,0.6678,1
+780,12,Mensal,Fibra Óptica,83.56,0.9665,1
+781,42,Anual,Fibra Óptica,83.12,0.1103,0
+782,55,Mensal,Fibra Óptica,96.57,0.8354,0
+783,4,Dois anos,DSL,56.91,0.0619,0
+784,27,Mensal,Não,33.88,0.5128,0
+785,21,Mensal,Fibra Óptica,109.45,0.9728,1
+786,44,Mensal,Fibra Óptica,95.39,0.8931,1
+787,66,Anual,DSL,72.37,0.0133,0
+788,28,Anual,DSL,62.85,0.0616,0
+789,5,Mensal,DSL,76.21,0.9379,1
+790,46,Mensal,Fibra Óptica,94.72,0.8818,1
+791,23,Mensal,DSL,76.55,0.8653,1
+792,50,Mensal,Não,40.19,0.29,0
+793,11,Mensal,DSL,52.0,0.8608,1
+794,21,Mensal,Fibra Óptica,100.24,0.966,1
+795,28,Anual,DSL,69.52,0.072,0
+796,60,Mensal,Fibra Óptica,97.87,0.8048,1
+797,40,Dois anos,Não,52.17,0.006,0
+798,45,Mensal,DSL,73.18,0.6725,0
+799,51,Mensal,Fibra Óptica,98.22,0.865,1
+800,44,Anual,Fibra Óptica,70.35,0.0756,0
+801,64,Mensal,Fibra Óptica,95.21,0.761,1
+802,16,Mensal,Não,46.7,0.7109,1
+803,46,Mensal,DSL,85.66,0.7278,1
+804,19,Mensal,DSL,67.92,0.8625,1
+805,41,Dois anos,DSL,84.45,0.0217,0
+806,29,Mensal,Fibra Óptica,66.78,0.8935,1
+807,67,Anual,DSL,84.2,0.0169,0
+808,3,Mensal,Fibra Óptica,69.27,0.9689,1
+809,40,Anual,Fibra Óptica,94.6,0.1538,1
+810,4,Dois anos,Fibra Óptica,82.41,0.2172,0
+811,27,Mensal,Fibra Óptica,83.51,0.9335,1
+812,48,Mensal,DSL,73.75,0.6433,0
+813,18,Mensal,Não,45.47,0.6841,0
+814,23,Mensal,Fibra Óptica,95.77,0.9585,1
+815,49,Anual,DSL,66.72,0.0257,0
+816,52,Dois anos,Fibra Óptica,86.99,0.0301,0
+817,47,Anual,DSL,71.84,0.032,0
+818,6,Mensal,DSL,75.57,0.9341,1
+819,25,Mensal,Fibra Óptica,90.86,0.9489,1
+820,54,Mensal,Fibra Óptica,98.42,0.8479,0
+821,63,Dois anos,Fibra Óptica,92.65,0.0207,0
+822,16,Anual,DSL,71.92,0.1279,0
+823,29,Anual,DSL,73.98,0.0764,0
+824,63,Mensal,Fibra Óptica,94.5,0.7665,1
+825,9,Mensal,Fibra Óptica,85.51,0.9722,1
+826,66,Mensal,DSL,73.94,0.4331,1
+827,28,Mensal,Fibra Óptica,95.31,0.9473,1
+828,50,Mensal,DSL,69.29,0.5944,1
+829,32,Mensal,Não,48.41,0.5435,1
+830,29,Anual,Fibra Óptica,83.09,0.1877,1
+831,28,Mensal,DSL,78.85,0.8425,0
+832,2,Mensal,Fibra Óptica,89.45,0.9818,1
+833,66,Mensal,DSL,86.89,0.5135,0
+834,55,Anual,DSL,74.48,0.0235,0
+835,67,Mensal,Fibra Óptica,84.65,0.6792,0
+836,41,Anual,Fibra Óptica,81.78,0.1117,0
+837,70,Mensal,Fibra Óptica,98.85,0.7234,0
+838,6,Mensal,DSL,73.04,0.9301,1
+839,26,Mensal,Fibra Óptica,82.69,0.9352,1
+840,42,Mensal,Fibra Óptica,86.85,0.8814,1
+841,35,Dois anos,DSL,64.07,0.0175,0
+842,1,Anual,Não,28.49,0.0554,0
+843,8,Anual,Não,38.6,0.0512,1
+844,33,Anual,DSL,78.57,0.0711,0
+845,60,Mensal,Não,44.57,0.22,1
+846,45,Anual,DSL,58.74,0.0255,0
+847,21,Anual,DSL,75.56,0.1122,0
+848,58,Anual,Fibra Óptica,87.76,0.0607,0
+849,65,Dois anos,DSL,84.45,0.007,0
+850,21,Mensal,Fibra Óptica,76.58,0.9403,1
+851,67,Mensal,Fibra Óptica,105.57,0.7813,0
+852,17,Dois anos,DSL,64.2,0.0407,0
+853,42,Mensal,DSL,65.71,0.663,0
+854,24,Dois anos,Fibra Óptica,82.23,0.0957,1
+855,52,Mensal,Não,73.39,0.4598,0
+856,5,Mensal,DSL,77.28,0.9395,1
+857,4,Anual,Fibra Óptica,81.41,0.4239,0
+858,68,Mensal,DSL,77.89,0.4337,1
+859,13,Mensal,Fibra Óptica,75.51,0.9575,1
+860,64,Mensal,DSL,68.51,0.4233,1
+861,49,Mensal,Fibra Óptica,90.18,0.8523,1
+862,44,Dois anos,Fibra Óptica,90.62,0.0476,0
+863,53,Dois anos,Fibra Óptica,82.85,0.026,0
+864,6,Mensal,DSL,84.52,0.9466,0
+865,4,Mensal,DSL,61.13,0.9158,1
+866,7,Anual,Fibra Óptica,70.5,0.3266,1
+867,2,Mensal,DSL,69.77,0.9369,1
+868,68,Mensal,Fibra Óptica,96.38,0.7302,0
+869,33,Mensal,Fibra Óptica,104.39,0.9466,1
+870,9,Dois anos,DSL,66.26,0.0615,0
+871,23,Mensal,DSL,73.42,0.8559,1
+872,11,Mensal,Não,40.04,0.7257,1
+873,66,Mensal,Fibra Óptica,102.9,0.7781,0
+874,57,Mensal,Não,76.69,0.421,0
+875,1,Mensal,Fibra Óptica,86.01,0.9812,1
+876,22,Mensal,Fibra Óptica,77.68,0.9391,1
+877,48,Anual,DSL,57.56,0.0216,0
+878,30,Dois anos,Fibra Óptica,77.19,0.0654,0
+879,17,Anual,DSL,67.88,0.1121,0
+880,30,Mensal,Fibra Óptica,84.03,0.9249,1
+881,31,Mensal,Não,46.48,0.5434,0
+882,51,Mensal,DSL,73.85,0.6102,1
+883,40,Mensal,Fibra Óptica,103.64,0.9256,1
+884,35,Mensal,DSL,63.92,0.7247,1
+885,45,Mensal,Fibra Óptica,88.72,0.8708,1
+886,59,Anual,Fibra Óptica,99.17,0.0757,0
+887,7,Mensal,DSL,83.7,0.943,1
+888,36,Anual,Fibra Óptica,80.22,0.1333,0
+889,55,Mensal,Fibra Óptica,93.32,0.8239,1
+890,21,Mensal,Fibra Óptica,105.44,0.9701,1
+891,63,Anual,Fibra Óptica,101.9,0.0675,0
+892,15,Mensal,DSL,64.64,0.875,1
+893,3,Mensal,DSL,61.07,0.9193,1
+894,55,Dois anos,Fibra Óptica,86.19,0.0257,0
+895,56,Dois anos,Fibra Óptica,77.15,0.0197,0
+896,16,Anual,Fibra Óptica,78.35,0.277,0
+897,72,Dois anos,Fibra Óptica,91.29,0.0131,0
+898,44,Anual,Não,32.44,0.0082,0
+899,3,Mensal,DSL,72.03,0.9374,1
+900,44,Dois anos,Fibra Óptica,87.33,0.044,1
+901,26,Anual,DSL,65.87,0.0723,0
+902,70,Mensal,Fibra Óptica,105.24,0.7542,1
+903,20,Dois anos,Fibra Óptica,73.16,0.0927,0
+904,7,Dois anos,DSL,57.87,0.0552,0
+905,64,Mensal,Fibra Óptica,80.69,0.689,0
+906,15,Mensal,Fibra Óptica,61.39,0.9349,1
+907,24,Mensal,Fibra Óptica,79.59,0.9363,1
+908,48,Mensal,Fibra Óptica,92.9,0.8663,1
+909,24,Mensal,Fibra Óptica,89.19,0.9492,1
+910,24,Mensal,DSL,70.49,0.8403,1
+911,36,Dois anos,DSL,62.68,0.0161,0
+912,10,Anual,Não,39.55,0.0478,0
+913,40,Dois anos,Fibra Óptica,82.32,0.0469,0
+914,65,Anual,Não,43.61,0.004,0
+915,72,Mensal,Fibra Óptica,83.5,0.6181,0
+916,53,Anual,DSL,77.78,0.0279,1
+917,43,Mensal,Fibra Óptica,80.52,0.858,1
+918,17,Dois anos,Não,50.94,0.0172,0
+919,63,Mensal,Fibra Óptica,86.49,0.7288,1
+920,7,Mensal,Fibra Óptica,82.67,0.9729,1
+921,52,Anual,DSL,80.21,0.031,0
+922,61,Mensal,DSL,75.36,0.5015,0
+923,34,Mensal,DSL,64.04,0.7348,1
+924,42,Mensal,Não,50.37,0.4361,1
+925,59,Mensal,DSL,87.19,0.5982,1
+926,67,Anual,Não,50.39,0.0043,0
+927,3,Mensal,Fibra Óptica,83.4,0.9779,1
+928,38,Mensal,Fibra Óptica,90.24,0.9074,1
+929,30,Mensal,Fibra Óptica,101.04,0.9496,1
+930,17,Mensal,DSL,60.16,0.8504,1
+931,63,Mensal,Fibra Óptica,98.3,0.783,1
+932,10,Anual,Fibra Óptica,101.58,0.4774,1
+933,25,Mensal,Fibra Óptica,89.01,0.9466,1
+934,31,Mensal,DSL,81.38,0.8315,1
+935,17,Mensal,Fibra Óptica,81.18,0.9554,1
+936,50,Mensal,Fibra Óptica,88.7,0.8413,1
+937,47,Mensal,Fibra Óptica,93.6,0.8737,1
+938,1,Mensal,DSL,67.89,0.937,1
+939,12,Anual,DSL,55.97,0.1065,0
+940,29,Mensal,DSL,80.93,0.8431,0
+941,64,Mensal,Fibra Óptica,91.81,0.7452,1
+942,30,Mensal,Fibra Óptica,96.3,0.9436,1
+943,31,Anual,Fibra Óptica,83.28,0.1742,1
+944,49,Mensal,Fibra Óptica,105.65,0.8947,1
+945,57,Anual,DSL,71.33,0.0198,0
+946,15,Anual,DSL,57.62,0.0971,0
+947,49,Mensal,Fibra Óptica,103.49,0.8895,1
+948,64,Mensal,Fibra Óptica,83.62,0.7044,0
+949,65,Anual,Não,46.89,0.0043,0
+950,24,Anual,Não,40.15,0.0254,0
+951,56,Anual,Fibra Óptica,97.85,0.0838,1
+952,60,Mensal,DSL,83.39,0.5633,1
+953,12,Mensal,Fibra Óptica,88.23,0.9701,1
+954,60,Mensal,DSL,93.76,0.6258,1
+955,67,Mensal,Fibra Óptica,97.56,0.7452,1
+956,64,Anual,DSL,62.04,0.0113,0
+957,63,Mensal,Fibra Óptica,85.49,0.7238,1
+958,19,Anual,Fibra Óptica,68.98,0.2079,0
+959,36,Mensal,DSL,74.46,0.7656,0
+960,61,Mensal,DSL,78.51,0.5212,1
+961,7,Mensal,Fibra Óptica,88.56,0.9765,1
+962,17,Mensal,Fibra Óptica,89.3,0.9633,1
+963,15,Mensal,Fibra Óptica,88.5,0.9659,0
+964,29,Mensal,Fibra Óptica,104.58,0.9557,1
+965,9,Dois anos,Fibra Óptica,78.72,0.166,0
+966,13,Anual,Fibra Óptica,73.0,0.2791,0
+967,71,Dois anos,DSL,66.65,0.0034,0
+968,35,Mensal,Não,46.08,0.493,1
+969,59,Mensal,Fibra Óptica,94.08,0.7974,1
+970,6,Anual,Fibra Óptica,66.1,0.3131,0
+971,4,Dois anos,Fibra Óptica,84.45,0.2261,0
+972,69,Anual,Fibra Óptica,79.35,0.0299,0
+973,70,Mensal,Fibra Óptica,101.11,0.7345,1
+974,1,Anual,Não,46.08,0.0835,1
+975,18,Mensal,DSL,77.62,0.8934,1
+976,36,Mensal,Fibra Óptica,92.3,0.9191,1
+977,47,Mensal,DSL,77.14,0.6732,1
+978,61,Dois anos,Fibra Óptica,99.86,0.0271,0
+979,1,Mensal,Fibra Óptica,91.27,0.9834,1
+980,10,Anual,Fibra Óptica,68.18,0.2838,0
+981,2,Mensal,DSL,74.07,0.943,1
+982,43,Mensal,Fibra Óptica,82.21,0.8631,1
+983,39,Anual,DSL,76.53,0.0517,0
+984,39,Mensal,DSL,82.35,0.775,0
+985,15,Mensal,Não,70.26,0.823,1
+986,55,Anual,DSL,73.68,0.023,0
+987,66,Anual,DSL,72.53,0.0133,0
+988,51,Mensal,Fibra Óptica,91.06,0.8427,1
+989,71,Mensal,Fibra Óptica,102.72,0.733,1
+990,60,Anual,Fibra Óptica,93.96,0.0641,1
+991,7,Anual,DSL,68.07,0.1702,0
+992,58,Mensal,Fibra Óptica,105.94,0.8474,1
+993,45,Anual,Fibra Óptica,91.34,0.1165,0
+994,42,Mensal,Fibra Óptica,78.82,0.8587,1
+995,15,Anual,Fibra Óptica,77.1,0.2804,0
+996,26,Dois anos,Não,40.3,0.0087,1
+997,26,Mensal,DSL,77.43,0.8504,1
+998,8,Mensal,Fibra Óptica,75.54,0.9662,1
+999,25,Anual,Não,53.23,0.0333,0
+1000,12,Dois anos,Não,33.36,0.0142,0
+1001,33,Anual,DSL,76.86,0.0683,0
+1002,63,Anual,Fibra Óptica,97.64,0.061,0
+1003,54,Dois anos,Fibra Óptica,78.51,0.0223,0
+1004,20,Mensal,Não,54.23,0.7101,1
+1005,42,Anual,DSL,80.81,0.0499,0
+1006,65,Anual,Fibra Óptica,91.65,0.0484,0
+1007,69,Mensal,Fibra Óptica,102.96,0.7525,1
+1008,23,Anual,DSL,56.29,0.0662,0
+1009,23,Mensal,Fibra Óptica,78.13,0.937,0
+1010,5,Mensal,DSL,73.36,0.9336,1
+1011,56,Mensal,Não,38.16,0.2255,0
+1012,21,Mensal,Fibra Óptica,82.79,0.9484,1
+1013,26,Anual,DSL,66.42,0.0733,0
+1014,28,Dois anos,DSL,69.67,0.0279,0
+1015,8,Mensal,Fibra Óptica,98.46,0.9807,1
+1016,8,Dois anos,Fibra Óptica,84.89,0.196,0
+1017,42,Mensal,Fibra Óptica,80.64,0.8641,1
+1018,31,Mensal,Fibra Óptica,87.16,0.927,1
+1019,24,Mensal,DSL,76.77,0.8602,1
+1020,58,Mensal,DSL,75.38,0.5376,1
+1021,16,Anual,DSL,69.33,0.1208,0
+1022,30,Mensal,DSL,64.93,0.7744,1
+1023,23,Mensal,DSL,64.08,0.8246,0
+1024,36,Mensal,Fibra Óptica,115.12,0.9526,1
+1025,10,Anual,DSL,60.32,0.1276,0
+1026,72,Mensal,Não,56.76,0.177,0
+1027,22,Anual,Fibra Óptica,92.59,0.2909,0
+1028,16,Mensal,DSL,71.48,0.8879,1
+1029,51,Anual,Fibra Óptica,100.12,0.1096,0
+1030,40,Mensal,Fibra Óptica,115.06,0.943,1
+1031,54,Mensal,Fibra Óptica,97.03,0.8434,1
+1032,72,Mensal,DSL,109.22,0.5804,0
+1033,51,Anual,DSL,68.27,0.0243,0
+1034,36,Mensal,DSL,53.7,0.6602,1
+1035,24,Mensal,Fibra Óptica,92.34,0.9529,1
+1036,43,Mensal,Fibra Óptica,97.81,0.903,1
+1037,66,Mensal,Fibra Óptica,85.37,0.6934,1
+1038,40,Mensal,Não,39.92,0.3961,1
+1039,40,Anual,Fibra Óptica,78.01,0.1072,0
+1040,9,Anual,DSL,49.28,0.1043,0
+1041,32,Mensal,Fibra Óptica,90.43,0.9292,1
+1042,52,Mensal,DSL,71.78,0.5863,0
+1043,60,Mensal,DSL,95.0,0.633,1
+1044,66,Anual,Fibra Óptica,100.52,0.0571,1
+1045,47,Mensal,DSL,74.99,0.6612,1
+1046,67,Anual,Fibra Óptica,88.89,0.0413,0
+1047,5,Mensal,Não,58.3,0.8478,1
+1048,43,Mensal,Não,59.61,0.4816,0
+1049,19,Dois anos,Fibra Óptica,64.63,0.0797,0
+1050,26,Anual,Fibra Óptica,85.03,0.2189,1
+1051,69,Mensal,DSL,85.02,0.4659,0
+1052,49,Dois anos,DSL,69.42,0.0103,0
+1053,32,Dois anos,DSL,72.97,0.025,0
+1054,69,Mensal,DSL,77.04,0.4168,0
+1055,29,Mensal,DSL,57.89,0.7513,1
+1056,71,Mensal,Fibra Óptica,106.97,0.7533,1
+1057,22,Mensal,Fibra Óptica,79.28,0.9414,1
+1058,21,Anual,Fibra Óptica,78.31,0.2314,0
+1059,47,Mensal,Fibra Óptica,95.45,0.8787,1
+1060,68,Anual,Fibra Óptica,78.26,0.0305,0
+1061,6,Dois anos,Não,34.23,0.0192,0
+1062,53,Anual,DSL,62.4,0.0192,0
+1063,30,Mensal,Não,43.69,0.538,1
+1064,63,Mensal,Fibra Óptica,86.56,0.7291,1
+1065,57,Mensal,Fibra Óptica,83.77,0.77,0
+1066,13,Anual,Fibra Óptica,88.05,0.3606,1
+1067,49,Mensal,Fibra Óptica,99.09,0.8782,0
+1068,71,Mensal,DSL,82.0,0.4236,0
+1069,11,Mensal,DSL,64.89,0.8951,1
+1070,55,Anual,DSL,61.03,0.0169,0
+1071,8,Anual,DSL,40.77,0.0899,0
+1072,12,Mensal,Fibra Óptica,80.95,0.9644,1
+1073,19,Mensal,DSL,68.38,0.8638,1
+1074,39,Anual,Não,47.79,0.0151,0
+1075,57,Dois anos,Fibra Óptica,92.68,0.0274,0
+1076,9,Dois anos,DSL,59.11,0.0519,0
+1077,3,Dois anos,DSL,59.19,0.0682,0
+1078,53,Dois anos,Fibra Óptica,77.83,0.023,0
+1079,24,Anual,Fibra Óptica,80.85,0.2174,0
+1080,43,Mensal,Fibra Óptica,96.41,0.8999,1
+1081,31,Dois anos,Não,31.12,0.0054,0
+1082,42,Mensal,Fibra Óptica,90.98,0.8917,1
+1083,24,Mensal,Fibra Óptica,88.82,0.9488,1
+1084,62,Dois anos,Fibra Óptica,76.61,0.0146,0
+1085,9,Dois anos,Não,25.56,0.0135,0
+1086,56,Mensal,Fibra Óptica,106.29,0.8605,1
+1087,31,Dois anos,Fibra Óptica,86.74,0.078,0
+1088,7,Mensal,Fibra Óptica,82.12,0.9725,1
+1089,65,Mensal,Fibra Óptica,95.29,0.7525,1
+1090,55,Mensal,DSL,84.94,0.6303,1
+1091,12,Anual,Fibra Óptica,71.11,0.2792,0
+1092,39,Mensal,Fibra Óptica,90.68,0.9042,1
+1093,12,Mensal,Fibra Óptica,93.73,0.9738,1
+1094,14,Mensal,Fibra Óptica,79.08,0.9591,1
+1095,22,Mensal,DSL,73.94,0.8633,1
+1096,25,Anual,DSL,48.95,0.0509,0
+1097,71,Anual,Fibra Óptica,91.39,0.0365,0
+1098,37,Mensal,DSL,73.5,0.7524,1
+1099,31,Mensal,DSL,90.67,0.8616,1
+1100,62,Anual,Fibra Óptica,91.19,0.0549,0
+1101,3,Anual,DSL,58.37,0.1632,0
+1102,64,Dois anos,Fibra Óptica,90.33,0.0186,0
+1103,3,Mensal,DSL,70.56,0.9352,1
+1104,8,Dois anos,DSL,50.83,0.0447,0
+1105,3,Dois anos,DSL,58.69,0.0674,0
+1106,32,Dois anos,Fibra Óptica,97.26,0.095,1
+1107,71,Mensal,DSL,84.74,0.4404,1
+1108,61,Anual,Fibra Óptica,75.55,0.0396,0
+1109,6,Mensal,Fibra Óptica,83.0,0.9743,1
+1110,44,Anual,DSL,73.5,0.0383,1
+1111,68,Mensal,Fibra Óptica,95.51,0.7259,1
+1112,62,Anual,DSL,86.22,0.0225,0
+1113,21,Mensal,Fibra Óptica,84.17,0.9501,1
+1114,44,Mensal,Não,66.87,0.5149,1
+1115,26,Mensal,Fibra Óptica,83.34,0.9362,1
+1116,17,Mensal,DSL,71.33,0.8826,1
+1117,64,Mensal,Fibra Óptica,106.42,0.8082,1
+1118,37,Anual,Fibra Óptica,70.56,0.1032,0
+1119,35,Anual,DSL,60.56,0.0425,0
+1120,38,Anual,Fibra Óptica,90.24,0.1521,0
+1121,16,Dois anos,Fibra Óptica,90.55,0.1605,0
+1122,65,Mensal,Fibra Óptica,89.93,0.7268,1
+1123,44,Anual,DSL,75.22,0.0399,0
+1124,26,Mensal,Fibra Óptica,78.52,0.9286,1
+1125,44,Anual,Fibra Óptica,91.01,0.1206,0
+1126,17,Mensal,DSL,85.44,0.9145,1
+1127,36,Mensal,DSL,72.02,0.7545,0
+1128,54,Anual,DSL,67.76,0.0209,0
+1129,60,Anual,Fibra Óptica,100.68,0.075,0
+1130,31,Mensal,DSL,80.05,0.8268,0
+1131,52,Anual,DSL,80.51,0.0313,0
+1132,35,Mensal,DSL,85.11,0.8172,1
+1133,6,Mensal,DSL,68.4,0.9222,1
+1134,71,Anual,Fibra Óptica,99.96,0.0448,0
+1135,63,Mensal,DSL,95.82,0.6039,0
+1136,49,Mensal,Fibra Óptica,89.72,0.8508,1
+1137,4,Mensal,Fibra Óptica,92.95,0.9817,1
+1138,49,Anual,Fibra Óptica,83.28,0.0817,0
+1139,18,Mensal,Fibra Óptica,100.5,0.9706,1
+1140,68,Anual,Fibra Óptica,95.54,0.0463,0
+1141,7,Anual,Fibra Óptica,67.91,0.3126,0
+1142,52,Mensal,Fibra Óptica,95.3,0.8502,1
+1143,29,Mensal,DSL,68.74,0.7984,1
+1144,69,Mensal,Fibra Óptica,104.1,0.7578,1
+1145,57,Mensal,DSL,76.97,0.5593,1
+1146,46,Mensal,Não,51.48,0.3962,0
+1147,38,Anual,Fibra Óptica,90.91,0.1543,0
+1148,43,Mensal,Fibra Óptica,87.8,0.8788,0
+1149,45,Dois anos,DSL,41.88,0.0063,0
+1150,21,Dois anos,Fibra Óptica,73.11,0.0887,0
+1151,39,Mensal,DSL,69.87,0.716,1
+1152,17,Anual,Fibra Óptica,94.77,0.3551,0
+1153,20,Anual,Não,27.12,0.0223,0
+1154,39,Mensal,Não,67.04,0.5754,0
+1155,46,Mensal,Fibra Óptica,93.72,0.8792,1
+1156,5,Mensal,Fibra Óptica,88.72,0.9787,1
+1157,71,Anual,DSL,73.4,0.0107,0
+1158,13,Mensal,DSL,68.83,0.8954,1
+1159,40,Mensal,Não,46.15,0.4338,1
+1160,52,Dois anos,Não,61.53,0.0042,0
+1161,20,Anual,DSL,59.43,0.0813,0
+1162,49,Mensal,Fibra Óptica,97.03,0.8726,1
+1163,37,Dois anos,Fibra Óptica,82.5,0.054,0
+1164,3,Anual,Fibra Óptica,78.93,0.4205,1
+1165,63,Anual,DSL,82.34,0.0195,1
+1166,12,Mensal,Fibra Óptica,91.13,0.9721,1
+1167,9,Dois anos,DSL,43.97,0.0362,0
+1168,45,Anual,Fibra Óptica,71.2,0.0738,0
+1169,14,Mensal,DSL,65.99,0.8837,1
+1170,30,Mensal,DSL,86.04,0.8533,1
+1171,3,Mensal,Fibra Óptica,101.72,0.9859,1
+1172,43,Mensal,Fibra Óptica,88.58,0.8809,1
+1173,64,Mensal,Fibra Óptica,96.16,0.7653,1
+1174,10,Mensal,DSL,59.76,0.8874,0
+1175,42,Dois anos,Fibra Óptica,84.64,0.0452,0
+1176,63,Anual,DSL,76.17,0.0168,0
+1177,16,Mensal,DSL,65.32,0.8716,1
+1178,19,Mensal,Fibra Óptica,86.5,0.9569,1
+1179,34,Dois anos,Fibra Óptica,84.58,0.0649,0
+1180,27,Mensal,DSL,88.35,0.8768,1
+1181,7,Mensal,Fibra Óptica,102.68,0.9834,0
+1182,33,Mensal,Fibra Óptica,113.38,0.9569,1
+1183,66,Mensal,DSL,74.4,0.4359,1
+1184,43,Mensal,DSL,55.86,0.5945,0
+1185,23,Mensal,DSL,73.11,0.8549,1
+1186,71,Mensal,DSL,70.62,0.3561,0
+1187,7,Mensal,Fibra Óptica,89.95,0.9773,1
+1188,16,Anual,DSL,61.87,0.1024,0
+1189,72,Mensal,Não,50.41,0.155,0
+1190,12,Mensal,Fibra Óptica,85.78,0.9683,1
+1191,59,Dois anos,DSL,77.97,0.0079,0
+1192,11,Anual,Fibra Óptica,83.52,0.3566,1
+1193,17,Anual,DSL,65.06,0.1053,1
+1194,56,Mensal,DSL,70.7,0.5323,1
+1195,48,Mensal,DSL,66.61,0.6014,0
+1196,28,Dois anos,Não,42.48,0.0083,0
+1197,20,Mensal,Não,44.05,0.655,1
+1198,67,Mensal,Fibra Óptica,87.33,0.6936,1
+1199,34,Mensal,Fibra Óptica,95.13,0.9306,1
+1200,5,Mensal,DSL,68.96,0.9265,1
+1201,57,Mensal,Fibra Óptica,91.8,0.8036,1
+1202,39,Mensal,Não,65.34,0.565,1
+1203,13,Mensal,Não,40.56,0.7089,0
+1204,55,Dois anos,Fibra Óptica,92.71,0.0301,0
+1205,38,Mensal,Fibra Óptica,92.23,0.9115,1
+1206,37,Mensal,Não,54.8,0.5235,1
+1207,62,Anual,Fibra Óptica,90.25,0.0537,0
+1208,30,Mensal,Fibra Óptica,98.31,0.9462,1
+1209,4,Dois anos,Fibra Óptica,88.67,0.245,0
+1210,59,Anual,Não,36.94,0.0045,0
+1211,15,Anual,Fibra Óptica,91.74,0.3597,0
+1212,37,Anual,DSL,66.34,0.0445,0
+1213,32,Anual,Fibra Óptica,87.16,0.1814,0
+1214,66,Mensal,Fibra Óptica,98.7,0.7594,1
+1215,2,Dois anos,DSL,53.82,0.0629,0
+1216,18,Mensal,DSL,66.31,0.8634,1
+1217,28,Mensal,Fibra Óptica,90.96,0.9416,1
+1218,44,Mensal,Fibra Óptica,86.64,0.8703,1
+1219,16,Mensal,Fibra Óptica,93.32,0.9682,1
+1220,46,Dois anos,Fibra Óptica,68.95,0.0257,0
+1221,13,Mensal,DSL,68.88,0.8955,1
+1222,66,Mensal,DSL,92.41,0.5479,0
+1223,68,Anual,Fibra Óptica,88.84,0.0394,0
+1224,7,Anual,DSL,54.97,0.1288,0
+1225,44,Mensal,Fibra Óptica,91.35,0.8831,1
+1226,59,Dois anos,Fibra Óptica,75.71,0.0165,0
+1227,26,Mensal,Fibra Óptica,95.84,0.9525,1
+1228,50,Anual,Fibra Óptica,88.16,0.0874,0
+1229,58,Mensal,Fibra Óptica,92.36,0.7982,0
+1230,62,Mensal,Fibra Óptica,101.59,0.8044,0
+1231,42,Dois anos,Fibra Óptica,80.94,0.0414,1
+1232,44,Dois anos,Não,35.69,0.0033,0
+1233,11,Anual,Não,37.1,0.0431,0
+1234,33,Mensal,DSL,67.03,0.758,1
+1235,53,Dois anos,Fibra Óptica,73.76,0.0208,0
+1236,58,Mensal,Fibra Óptica,99.99,0.8272,0
+1237,26,Mensal,DSL,66.79,0.8133,1
+1238,21,Mensal,Fibra Óptica,82.3,0.9478,1
+1239,52,Mensal,Fibra Óptica,101.45,0.8688,1
+1240,4,Mensal,Fibra Óptica,72.74,0.97,1
+1241,16,Mensal,Fibra Óptica,79.5,0.9556,1
+1242,54,Mensal,Fibra Óptica,88.77,0.8141,1
+1243,49,Anual,DSL,85.01,0.0401,0
+1244,59,Anual,Fibra Óptica,87.03,0.057,0
+1245,56,Anual,DSL,73.64,0.0219,0
+1246,60,Dois anos,DSL,69.35,0.0061,0
+1247,24,Mensal,DSL,61.21,0.8066,1
+1248,33,Dois anos,Fibra Óptica,83.31,0.0659,0
+1249,44,Dois anos,Fibra Óptica,89.57,0.0464,0
+1250,53,Mensal,DSL,92.85,0.6958,1
+1251,28,Mensal,Fibra Óptica,87.28,0.9363,1
+1252,52,Mensal,Fibra Óptica,98.75,0.8609,1
+1253,13,Mensal,DSL,78.64,0.9162,1
+1254,21,Mensal,Não,48.49,0.6691,1
+1255,49,Mensal,DSL,95.85,0.7492,1
+1256,56,Mensal,Fibra Óptica,111.74,0.876,1
+1257,6,Dois anos,DSL,72.36,0.081,0
+1258,70,Dois anos,DSL,59.44,0.0029,0
+1259,57,Mensal,Fibra Óptica,92.21,0.8052,1
+1260,26,Anual,Fibra Óptica,89.84,0.2401,0
+1261,47,Mensal,Fibra Óptica,93.47,0.8733,1
+1262,20,Mensal,DSL,56.56,0.8182,1
+1263,9,Mensal,Fibra Óptica,87.94,0.9738,1
+1264,43,Mensal,Fibra Óptica,110.19,0.927,1
+1265,65,Anual,DSL,88.78,0.0208,0
+1266,64,Dois anos,DSL,77.5,0.0062,0
+1267,6,Mensal,Não,46.16,0.7967,1
+1268,44,Mensal,Fibra Óptica,92.31,0.8855,0
+1269,6,Mensal,DSL,72.08,0.9285,1
+1270,70,Mensal,DSL,76.53,0.4021,1
+1271,30,Mensal,Fibra Óptica,85.53,0.9275,1
+1272,67,Anual,DSL,76.04,0.0139,0
+1273,37,Mensal,DSL,93.54,0.8337,0
+1274,52,Anual,Não,52.96,0.0093,0
+1275,2,Mensal,Fibra Óptica,87.08,0.9808,1
+1276,51,Mensal,Fibra Óptica,103.42,0.8795,1
+1277,44,Anual,Fibra Óptica,101.45,0.1511,0
+1278,13,Dois anos,Fibra Óptica,87.35,0.1694,0
+1279,33,Mensal,DSL,65.08,0.749,1
+1280,25,Mensal,Fibra Óptica,104.51,0.9631,1
+1281,3,Anual,Fibra Óptica,86.92,0.4698,1
+1282,59,Mensal,DSL,67.85,0.4786,0
+1283,49,Mensal,Fibra Óptica,90.27,0.8526,1
+1284,29,Mensal,DSL,54.11,0.7332,0
+1285,23,Mensal,Fibra Óptica,81.35,0.9416,1
+1286,17,Mensal,Fibra Óptica,86.73,0.9609,1
+1287,55,Anual,Fibra Óptica,90.99,0.0748,0
+1288,5,Dois anos,DSL,55.81,0.0576,0
+1289,38,Mensal,DSL,77.0,0.7597,1
+1290,17,Anual,Fibra Óptica,76.81,0.26,1
+1291,6,Anual,Fibra Óptica,83.23,0.4116,0
+1292,42,Dois anos,Fibra Óptica,81.81,0.0423,0
+1293,21,Dois anos,Fibra Óptica,83.5,0.112,1
+1294,67,Mensal,DSL,88.85,0.5138,0
+1295,52,Mensal,Fibra Óptica,100.37,0.8657,1
+1296,29,Anual,DSL,65.35,0.0625,0
+1297,71,Mensal,Fibra Óptica,81.45,0.6173,1
+1298,57,Anual,DSL,77.04,0.0228,0
+1299,36,Dois anos,Fibra Óptica,67.91,0.0399,0
+1300,10,Dois anos,Fibra Óptica,83.12,0.1748,0
+1301,6,Mensal,DSL,80.07,0.9407,1
+1302,60,Anual,Fibra Óptica,98.13,0.0706,0
+1303,34,Mensal,Não,61.54,0.6002,0
+1304,67,Mensal,Fibra Óptica,106.12,0.7836,0
+1305,35,Anual,DSL,60.78,0.0427,0
+1306,37,Mensal,Não,39.24,0.4268,1
+1307,60,Mensal,Fibra Óptica,75.14,0.7002,1
+1308,33,Mensal,DSL,75.08,0.793,1
+1309,38,Mensal,DSL,79.2,0.7696,1
+1310,66,Anual,Fibra Óptica,93.18,0.0479,0
+1311,18,Anual,DSL,64.86,0.1004,0
+1312,17,Mensal,DSL,80.08,0.9034,1
+1313,67,Mensal,Não,58.94,0.224,0
+1314,67,Mensal,DSL,65.75,0.3723,0
+1315,71,Mensal,Fibra Óptica,84.33,0.6342,0
+1316,67,Mensal,Fibra Óptica,107.36,0.7889,1
+1317,2,Anual,Fibra Óptica,83.15,0.4583,0
+1318,69,Anual,DSL,61.4,0.0088,0
+1319,12,Mensal,Fibra Óptica,97.97,0.9764,1
+1320,65,Mensal,DSL,76.07,0.4581,0
+1321,50,Mensal,DSL,87.9,0.7,0
+1322,38,Mensal,DSL,71.01,0.7313,1
+1323,33,Dois anos,DSL,74.54,0.0248,0
+1324,50,Mensal,DSL,84.15,0.68,1
+1325,47,Mensal,Não,48.54,0.3676,0
+1326,39,Dois anos,Fibra Óptica,76.97,0.0432,1
+1327,6,Dois anos,DSL,71.39,0.0792,0
+1328,22,Mensal,Não,51.35,0.6743,1
+1329,13,Mensal,Fibra Óptica,76.62,0.9586,1
+1330,72,Mensal,Fibra Óptica,88.25,0.6457,0
+1331,61,Mensal,Fibra Óptica,90.61,0.7662,1
+1332,2,Mensal,Fibra Óptica,82.88,0.9787,1
+1333,45,Mensal,DSL,65.15,0.6269,1
+1334,19,Dois anos,Fibra Óptica,92.94,0.1495,0
+1335,37,Mensal,Fibra Óptica,82.19,0.8937,1
+1336,67,Mensal,Fibra Óptica,86.7,0.6903,0
+1337,43,Mensal,Fibra Óptica,75.08,0.8406,1
+1338,69,Mensal,DSL,78.89,0.4281,0
+1339,24,Mensal,Fibra Óptica,85.54,0.9446,1
+1340,21,Dois anos,Fibra Óptica,84.38,0.1142,0
+1341,61,Dois anos,Fibra Óptica,80.61,0.0169,0
+1342,72,Dois anos,Fibra Óptica,86.52,0.0116,0
+1343,48,Mensal,DSL,75.18,0.6515,0
+1344,59,Dois anos,Fibra Óptica,84.56,0.0205,0
+1345,29,Dois anos,DSL,59.61,0.0208,0
+1346,56,Mensal,Fibra Óptica,88.11,0.7965,0
+1347,13,Anual,DSL,66.03,0.1275,0
+1348,42,Anual,Não,55.56,0.0159,0
+1349,54,Mensal,Fibra Óptica,116.57,0.8977,1
+1350,29,Anual,DSL,57.47,0.0519,0
+1351,20,Anual,Fibra Óptica,73.37,0.2183,1
+1352,1,Mensal,Fibra Óptica,82.97,0.9797,1
+1353,34,Anual,Fibra Óptica,91.98,0.1851,0
+1354,27,Mensal,DSL,75.08,0.8363,0
+1355,48,Mensal,Não,47.09,0.3483,1
+1356,27,Mensal,Fibra Óptica,96.55,0.9511,1
+1357,52,Mensal,Fibra Óptica,81.28,0.7999,1
+1358,6,Mensal,Fibra Óptica,81.73,0.9735,1
+1359,72,Mensal,Fibra Óptica,89.49,0.6528,1
+1360,7,Mensal,DSL,60.17,0.9019,1
+1361,26,Mensal,DSL,60.65,0.7889,0
+1362,19,Mensal,DSL,65.42,0.8549,1
+1363,58,Anual,DSL,66.06,0.0166,0
+1364,36,Dois anos,DSL,50.6,0.012,0
+1365,55,Mensal,DSL,64.33,0.5046,1
+1366,56,Mensal,Não,46.96,0.2662,0
+1367,47,Dois anos,DSL,70.66,0.0117,0
+1368,43,Mensal,DSL,64.89,0.6475,1
+1369,37,Anual,DSL,71.86,0.0507,1
+1370,39,Anual,Fibra Óptica,84.91,0.1302,0
+1371,56,Anual,Não,52.17,0.0075,0
+1372,58,Dois anos,Fibra Óptica,69.33,0.0148,0
+1373,33,Mensal,DSL,65.79,0.7523,1
+1374,62,Mensal,Não,60.47,0.276,0
+1375,2,Dois anos,Fibra Óptica,91.82,0.2788,0
+1376,32,Mensal,Fibra Óptica,83.76,0.9174,1
+1377,50,Mensal,Fibra Óptica,77.3,0.7994,1
+1378,44,Dois anos,Não,44.42,0.0041,0
+1379,30,Dois anos,Fibra Óptica,91.89,0.0917,0
+1380,67,Dois anos,Fibra Óptica,87.44,0.0151,0
+1381,5,Mensal,Fibra Óptica,78.54,0.9727,1
+1382,6,Mensal,Não,38.83,0.7655,1
+1383,34,Anual,DSL,77.16,0.0658,0
+1384,44,Mensal,DSL,98.35,0.8017,0
+1385,30,Anual,DSL,80.09,0.0841,0
+1386,56,Anual,DSL,77.71,0.0242,0
+1387,47,Anual,DSL,74.77,0.0343,0
+1388,31,Mensal,Fibra Óptica,88.64,0.9294,1
+1389,21,Anual,Não,42.95,0.0312,0
+1390,54,Dois anos,Fibra Óptica,82.57,0.0247,0
+1391,36,Mensal,Fibra Óptica,73.92,0.8776,1
+1392,61,Mensal,DSL,57.19,0.3898,0
+1393,15,Anual,Fibra Óptica,84.94,0.3216,1
+1394,56,Mensal,Fibra Óptica,92.43,0.8135,1
+1395,51,Mensal,Fibra Óptica,86.9,0.8284,0
+1396,39,Mensal,DSL,76.49,0.7484,1
+1397,69,Anual,DSL,75.91,0.0126,0
+1398,53,Anual,DSL,62.01,0.019,0
+1399,67,Dois anos,DSL,58.95,0.0034,0
+1400,52,Mensal,DSL,83.93,0.6575,1
+1401,21,Mensal,Fibra Óptica,78.58,0.943,1
+1402,28,Dois anos,DSL,63.94,0.0242,0
+1403,64,Anual,DSL,73.59,0.015,0
+1404,2,Dois anos,DSL,55.16,0.0649,0
+1405,66,Mensal,DSL,77.14,0.4528,1
+1406,69,Mensal,Fibra Óptica,95.46,0.716,1
+1407,61,Anual,DSL,71.76,0.0166,0
+1408,34,Mensal,DSL,63.09,0.7301,0
+1409,50,Mensal,Fibra Óptica,90.73,0.8479,1
+1410,22,Mensal,Fibra Óptica,93.42,0.9581,1
+1411,13,Anual,Fibra Óptica,94.44,0.3982,0
+1412,19,Mensal,Não,59.91,0.7476,1
+1413,65,Mensal,Fibra Óptica,73.38,0.6375,0
+1414,29,Mensal,Fibra Óptica,97.86,0.9481,1
+1415,52,Dois anos,DSL,67.04,0.0084,0
+1416,42,Dois anos,DSL,55.44,0.0102,0
+1417,72,Mensal,Fibra Óptica,94.65,0.6814,1
+1418,38,Mensal,Fibra Óptica,102.25,0.9297,1
+1419,32,Mensal,DSL,75.15,0.801,1
+1420,28,Anual,Fibra Óptica,78.83,0.179,0
+1421,49,Anual,Não,39.55,0.0077,0
+1422,6,Mensal,Fibra Óptica,82.99,0.9743,1
+1423,70,Mensal,Fibra Óptica,93.6,0.6964,1
+1424,71,Mensal,Fibra Óptica,87.59,0.6529,1
+1425,8,Mensal,Fibra Óptica,70.23,0.9616,1
+1426,2,Mensal,DSL,59.1,0.9192,1
+1427,64,Mensal,DSL,81.54,0.5041,0
+1428,67,Dois anos,Fibra Óptica,65.16,0.0087,0
+1429,34,Mensal,Fibra Óptica,80.62,0.9032,1
+1430,3,Mensal,DSL,89.66,0.9588,1
+1431,8,Anual,Não,43.86,0.058,0
+1432,37,Anual,Fibra Óptica,101.45,0.1995,1
+1433,69,Dois anos,DSL,79.34,0.0051,0
+1434,57,Dois anos,Fibra Óptica,93.45,0.0279,0
+1435,3,Dois anos,Fibra Óptica,81.09,0.2198,0
+1436,48,Anual,Fibra Óptica,81.41,0.0817,0
+1437,59,Mensal,DSL,80.48,0.5573,1
+1438,51,Mensal,DSL,90.76,0.705,1
+1439,32,Mensal,Fibra Óptica,92.07,0.9319,1
+1440,8,Mensal,DSL,66.51,0.9112,1
+1441,53,Mensal,Fibra Óptica,92.7,0.8353,0
+1442,63,Anual,Fibra Óptica,102.46,0.0683,0
+1443,40,Mensal,DSL,63.1,0.6698,0
+1444,47,Anual,Fibra Óptica,103.43,0.1394,0
+1445,8,Dois anos,Fibra Óptica,72.77,0.1526,0
+1446,68,Mensal,Fibra Óptica,94.25,0.7195,1
+1447,26,Anual,DSL,62.07,0.0662,0
+1448,72,Mensal,Fibra Óptica,98.2,0.7004,1
+1449,12,Mensal,Não,46.76,0.749,1
+1450,55,Mensal,Fibra Óptica,97.42,0.8383,1
+1451,55,Mensal,Fibra Óptica,89.86,0.811,1
+1452,58,Mensal,Fibra Óptica,83.85,0.7617,0
+1453,20,Mensal,Fibra Óptica,81.3,0.9489,1
+1454,70,Anual,Fibra Óptica,81.09,0.0298,0
+1455,30,Anual,Fibra Óptica,69.92,0.1368,0
+1456,52,Dois anos,Fibra Óptica,87.08,0.0302,0
+1457,6,Dois anos,DSL,62.89,0.065,0
+1458,45,Anual,DSL,53.15,0.0223,1
+1459,19,Anual,Fibra Óptica,70.32,0.2135,1
+1460,38,Anual,DSL,77.88,0.0559,0
+1461,54,Mensal,Fibra Óptica,98.42,0.8479,1
+1462,38,Anual,DSL,79.97,0.0587,0
+1463,6,Anual,Fibra Óptica,70.48,0.3372,0
+1464,47,Dois anos,Fibra Óptica,60.61,0.02,0
+1465,26,Mensal,DSL,56.48,0.771,1
+1466,45,Dois anos,DSL,68.63,0.0122,0
+1467,50,Mensal,Não,40.46,0.2914,0
+1468,1,Mensal,DSL,81.2,0.954,1
+1469,21,Anual,DSL,65.41,0.0892,0
+1470,11,Mensal,DSL,73.48,0.9136,1
+1471,50,Mensal,DSL,82.34,0.6701,0
+1472,31,Mensal,Fibra Óptica,99.16,0.9449,1
+1473,8,Mensal,DSL,70.24,0.9185,1
+1474,21,Dois anos,Não,41.01,0.0112,0
+1475,69,Anual,Fibra Óptica,72.91,0.0256,0
+1476,49,Mensal,Fibra Óptica,82.1,0.825,1
+1477,29,Mensal,Fibra Óptica,92.91,0.9416,1
+1478,72,Anual,Fibra Óptica,91.92,0.0353,0
+1479,49,Mensal,Fibra Óptica,88.92,0.8483,1
+1480,20,Anual,Fibra Óptica,74.19,0.2218,0
+1481,12,Dois anos,Fibra Óptica,82.21,0.1583,0
+1482,59,Anual,DSL,74.28,0.0194,0
+1483,23,Anual,Fibra Óptica,78.32,0.2148,0
+1484,27,Anual,Fibra Óptica,101.08,0.2852,0
+1485,19,Mensal,DSL,68.39,0.8639,1
+1486,53,Dois anos,Fibra Óptica,76.69,0.0224,0
+1487,11,Mensal,Fibra Óptica,96.78,0.9768,1
+1488,7,Mensal,DSL,60.3,0.9022,1
+1489,43,Anual,Fibra Óptica,79.02,0.0964,0
+1490,45,Mensal,DSL,79.11,0.7043,0
+1491,46,Anual,DSL,85.3,0.0463,0
+1492,38,Anual,Fibra Óptica,80.42,0.1231,0
+1493,18,Dois anos,DSL,42.08,0.0227,0
+1494,60,Mensal,DSL,89.15,0.5984,0
+1495,71,Anual,Fibra Óptica,90.32,0.0356,0
+1496,9,Mensal,Não,54.18,0.8057,1
+1497,23,Mensal,Fibra Óptica,92.49,0.9551,1
+1498,38,Mensal,DSL,86.36,0.7998,1
+1499,31,Dois anos,DSL,64.43,0.0213,0
+1500,63,Mensal,Fibra Óptica,78.58,0.6879,1
+1501,70,Mensal,DSL,79.56,0.4204,0
+1502,51,Dois anos,DSL,81.13,0.0125,0
+1503,29,Mensal,Fibra Óptica,105.08,0.9563,1
+1504,12,Dois anos,Não,46.89,0.0198,0
+1505,54,Anual,DSL,73.56,0.0241,0
+1506,62,Anual,Fibra Óptica,78.92,0.041,0
+1507,70,Mensal,DSL,94.53,0.5133,1
+1508,17,Dois anos,DSL,51.47,0.0299,0
+1509,45,Dois anos,DSL,66.06,0.0114,0
+1510,6,Mensal,Não,42.63,0.7821,0
+1511,69,Mensal,Não,60.9,0.2159,0
+1512,7,Anual,Fibra Óptica,84.52,0.4078,0
+1513,57,Mensal,DSL,104.08,0.7142,1
+1514,57,Mensal,Fibra Óptica,108.07,0.8601,1
+1515,34,Dois anos,Fibra Óptica,79.25,0.0573,0
+1516,61,Anual,Fibra Óptica,86.2,0.051,0
+1517,5,Mensal,Fibra Óptica,73.87,0.9694,1
+1518,64,Mensal,DSL,86.5,0.5351,0
+1519,26,Anual,DSL,50.22,0.0501,0
+1520,55,Mensal,Fibra Óptica,79.79,0.7694,1
+1521,9,Anual,DSL,62.45,0.1393,0
+1522,65,Mensal,Fibra Óptica,97.52,0.7628,1
+1523,12,Mensal,Não,42.11,0.7264,0
+1524,67,Anual,Fibra Óptica,95.95,0.0489,0
+1525,22,Mensal,Fibra Óptica,83.88,0.9474,1
+1526,39,Anual,Fibra Óptica,98.1,0.1723,0
+1527,50,Anual,Fibra Óptica,91.07,0.0934,0
+1528,46,Anual,Fibra Óptica,82.56,0.0916,1
+1529,41,Mensal,Fibra Óptica,82.86,0.8758,1
+1530,69,Anual,Fibra Óptica,106.8,0.0578,0
+1531,44,Mensal,Fibra Óptica,87.57,0.873,1
+1532,38,Mensal,Fibra Óptica,76.46,0.8741,1
+1533,6,Mensal,Fibra Óptica,91.01,0.9789,1
+1534,18,Anual,DSL,59.77,0.0895,0
+1535,34,Anual,Fibra Óptica,105.78,0.2428,1
+1536,68,Anual,Fibra Óptica,85.39,0.0363,0
+1537,38,Dois anos,DSL,52.35,0.0114,0
+1538,4,Mensal,DSL,54.51,0.9021,1
+1539,15,Mensal,Fibra Óptica,68.45,0.9449,1
+1540,43,Mensal,DSL,82.42,0.7401,1
+1541,11,Mensal,Não,63.37,0.8258,1
+1542,67,Anual,DSL,76.37,0.014,0
+1543,15,Anual,DSL,62.07,0.1073,1
+1544,54,Mensal,Não,43.75,0.2693,0
+1545,55,Mensal,Fibra Óptica,101.05,0.8502,1
+1546,44,Mensal,Não,40.31,0.3533,0
+1547,42,Anual,Fibra Óptica,80.21,0.1033,0
+1548,36,Mensal,DSL,71.48,0.752,1
+1549,15,Mensal,Fibra Óptica,96.94,0.9722,1
+1550,20,Mensal,Fibra Óptica,94.64,0.9629,1
+1551,33,Anual,Fibra Óptica,97.15,0.2133,1
+1552,41,Mensal,Não,72.73,0.5867,1
+1553,63,Mensal,Fibra Óptica,93.93,0.7639,1
+1554,54,Mensal,Fibra Óptica,112.16,0.8872,1
+1555,71,Mensal,DSL,95.44,0.507,1
+1556,41,Dois anos,DSL,67.99,0.0145,0
+1557,33,Mensal,Fibra Óptica,103.56,0.9456,1
+1558,56,Mensal,DSL,88.02,0.6371,0
+1559,35,Mensal,DSL,90.27,0.8357,1
+1560,70,Mensal,Não,33.6,0.1171,1
+1561,40,Anual,Fibra Óptica,76.89,0.1045,0
+1562,47,Mensal,DSL,64.6,0.6009,1
+1563,68,Anual,Fibra Óptica,93.09,0.0437,0
+1564,51,Anual,Não,49.74,0.009,0
+1565,27,Mensal,Fibra Óptica,77.41,0.9234,0
+1566,62,Mensal,Fibra Óptica,89.04,0.7503,1
+1567,67,Mensal,Não,57.46,0.2177,1
+1568,40,Mensal,Não,49.81,0.4564,0
+1569,61,Mensal,Fibra Óptica,95.06,0.7856,1
+1570,21,Anual,Fibra Óptica,78.04,0.2302,0
+1571,35,Mensal,Fibra Óptica,79.22,0.8957,1
+1572,58,Anual,Fibra Óptica,94.07,0.0703,0
+1573,14,Mensal,Fibra Óptica,74.27,0.9541,1
+1574,60,Dois anos,DSL,76.1,0.0072,0
+1575,67,Dois anos,Fibra Óptica,88.12,0.0153,0
+1576,71,Anual,DSL,83.35,0.0137,0
+1577,11,Mensal,DSL,78.19,0.9225,1
+1578,2,Anual,Não,24.5,0.0482,0
+1579,27,Anual,DSL,55.58,0.0543,0
+1580,37,Mensal,DSL,52.35,0.6417,1
+1581,38,Mensal,Fibra Óptica,77.2,0.8761,1
+1582,5,Mensal,Fibra Óptica,74.57,0.9699,1
+1583,48,Mensal,DSL,84.2,0.7008,1
+1584,36,Mensal,Fibra Óptica,95.11,0.9241,1
+1585,25,Mensal,Fibra Óptica,72.02,0.9206,1
+1586,35,Mensal,Fibra Óptica,96.84,0.9303,1
+1587,41,Mensal,DSL,69.52,0.6942,1
+1588,16,Mensal,Fibra Óptica,88.37,0.9641,1
+1589,55,Mensal,Fibra Óptica,94.04,0.8265,1
+1590,72,Mensal,Fibra Óptica,94.15,0.6787,1
+1591,26,Dois anos,Fibra Óptica,89.4,0.1031,0
+1592,54,Mensal,DSL,63.96,0.5142,1
+1593,5,Mensal,DSL,73.96,0.9346,1
+1594,28,Dois anos,Não,51.37,0.0104,0
+1595,41,Mensal,DSL,71.71,0.7057,1
+1596,58,Dois anos,DSL,62.61,0.0057,0
+1597,23,Mensal,DSL,63.12,0.8211,1
+1598,18,Dois anos,Fibra Óptica,79.05,0.1153,0
+1599,63,Mensal,DSL,82.29,0.5208,1
+1600,21,Anual,DSL,68.34,0.0954,0
+1601,16,Mensal,DSL,50.38,0.8237,1
+1602,56,Mensal,Fibra Óptica,108.86,0.868,1
+1603,7,Mensal,DSL,77.14,0.9335,1
+1604,51,Mensal,Não,51.35,0.3398,0
+1605,34,Mensal,Fibra Óptica,94.91,0.9303,1
+1606,57,Mensal,DSL,65.72,0.4892,0
+1607,62,Anual,Fibra Óptica,92.67,0.0568,0
+1608,29,Mensal,Fibra Óptica,82.29,0.9252,1
+1609,18,Mensal,DSL,74.49,0.8858,0
+1610,14,Anual,Fibra Óptica,70.65,0.2581,1
+1611,52,Mensal,Fibra Óptica,88.92,0.8288,1
+1612,32,Dois anos,Fibra Óptica,84.16,0.0703,0
+1613,58,Anual,DSL,67.15,0.017,0
+1614,54,Mensal,Fibra Óptica,95.03,0.8367,1
+1615,72,Mensal,DSL,79.87,0.3991,0
+1616,61,Mensal,Fibra Óptica,106.6,0.8302,1
+1617,66,Mensal,Fibra Óptica,103.09,0.7789,1
+1618,65,Dois anos,Fibra Óptica,87.29,0.0165,0
+1619,66,Mensal,DSL,100.43,0.5969,1
+1620,72,Anual,Fibra Óptica,94.07,0.0372,0
+1621,28,Mensal,Fibra Óptica,83.5,0.9304,1
+1622,23,Mensal,DSL,87.93,0.8951,0
+1623,43,Mensal,DSL,72.15,0.6878,1
+1624,61,Mensal,Fibra Óptica,91.55,0.7704,1
+1625,14,Dois anos,DSL,51.32,0.0343,0
+1626,72,Mensal,Fibra Óptica,95.51,0.6861,1
+1627,22,Anual,Não,48.55,0.0342,0
+1628,21,Mensal,Fibra Óptica,71.37,0.9325,1
+1629,29,Mensal,Fibra Óptica,87.98,0.9345,1
+1630,1,Mensal,DSL,53.55,0.9122,1
+1631,29,Mensal,DSL,85.28,0.8569,1
+1632,11,Mensal,Fibra Óptica,86.03,0.9699,1
+1633,58,Anual,Não,60.82,0.0085,0
+1634,56,Mensal,Fibra Óptica,92.86,0.8151,1
+1635,46,Mensal,DSL,60.61,0.5884,0
+1636,58,Anual,Fibra Óptica,84.0,0.0555,0
+1637,12,Mensal,Fibra Óptica,116.92,0.9852,1
+1638,19,Dois anos,Fibra Óptica,77.46,0.1066,0
+1639,64,Mensal,DSL,89.18,0.5517,1
+1640,68,Dois anos,Fibra Óptica,78.16,0.0114,0
+1641,20,Anual,DSL,61.64,0.0856,0
+1642,18,Anual,DSL,72.95,0.1202,0
+1643,9,Mensal,DSL,81.48,0.9343,1
+1644,53,Anual,Fibra Óptica,97.48,0.0948,0
+1645,48,Anual,Fibra Óptica,76.88,0.0736,0
+1646,14,Anual,Fibra Óptica,65.01,0.2321,1
+1647,45,Mensal,Não,38.29,0.3312,1
+1648,55,Mensal,Fibra Óptica,86.58,0.7981,1
+1649,22,Anual,DSL,61.97,0.079,0
+1650,4,Mensal,Fibra Óptica,88.78,0.9797,1
+1651,16,Mensal,Fibra Óptica,69.53,0.9438,1
+1652,43,Mensal,Fibra Óptica,78.03,0.8503,1
+1653,38,Mensal,DSL,76.61,0.7579,0
+1654,26,Mensal,Fibra Óptica,88.32,0.9432,1
+1655,40,Anual,Não,41.21,0.0123,0
+1656,48,Mensal,Não,68.4,0.4765,0
+1657,69,Mensal,Fibra Óptica,86.39,0.6677,1
+1658,64,Dois anos,DSL,77.0,0.0061,0
+1659,50,Anual,Fibra Óptica,87.6,0.0863,0
+1660,24,Mensal,Fibra Óptica,84.74,0.9436,1
+1661,29,Anual,DSL,59.15,0.054,0
+1662,69,Mensal,Fibra Óptica,80.13,0.6321,1
+1663,24,Anual,DSL,53.86,0.0598,0
+1664,33,Anual,DSL,64.03,0.0505,0
+1665,72,Mensal,Não,48.52,0.1489,0
+1666,29,Mensal,Fibra Óptica,81.43,0.9237,1
+1667,57,Mensal,Não,52.32,0.2833,1
+1668,15,Mensal,DSL,81.53,0.9144,1
+1669,29,Anual,DSL,71.05,0.0714,0
+1670,5,Dois anos,DSL,58.55,0.0614,0
+1671,61,Dois anos,DSL,59.19,0.0045,0
+1672,5,Anual,Fibra Óptica,75.97,0.3797,1
+1673,60,Mensal,Fibra Óptica,96.78,0.8005,1
+1674,62,Mensal,Fibra Óptica,87.69,0.7439,1
+1675,12,Mensal,Fibra Óptica,89.62,0.9711,1
+1676,1,Mensal,Fibra Óptica,83.32,0.9799,1
+1677,70,Mensal,Fibra Óptica,101.09,0.7345,1
+1678,47,Anual,DSL,96.7,0.0579,0
+1679,42,Mensal,Fibra Óptica,93.24,0.8971,1
+1680,44,Anual,DSL,73.09,0.0379,0
+1681,55,Anual,Fibra Óptica,84.16,0.0638,0
+1682,43,Mensal,Fibra Óptica,98.59,0.9047,1
+1683,55,Mensal,Fibra Óptica,86.74,0.7987,1
+1684,34,Anual,Não,44.78,0.0178,0
+1685,2,Mensal,DSL,50.92,0.9026,0
+1686,5,Mensal,DSL,84.35,0.9488,1
+1687,55,Mensal,Fibra Óptica,103.15,0.8568,1
+1688,14,Dois anos,Fibra Óptica,66.77,0.1041,0
+1689,8,Mensal,DSL,83.44,0.94,0
+1690,51,Mensal,Fibra Óptica,95.36,0.8564,1
+1691,12,Mensal,Fibra Óptica,91.8,0.9726,1
+1692,65,Mensal,Fibra Óptica,97.03,0.7606,1
+1693,23,Anual,Fibra Óptica,79.77,0.221,0
+1694,35,Mensal,Fibra Óptica,97.62,0.9315,1
+1695,32,Anual,Não,39.99,0.0174,0
+1696,29,Dois anos,DSL,52.93,0.0177,0
+1697,45,Mensal,Não,63.64,0.4828,0
+1698,61,Mensal,DSL,77.94,0.5176,1
+1699,18,Mensal,Fibra Óptica,94.99,0.9665,1
+1700,3,Mensal,Não,43.73,0.8099,1
+1701,53,Mensal,DSL,85.17,0.6537,0
+1702,44,Anual,DSL,53.99,0.0238,0
+1703,33,Mensal,DSL,80.61,0.8148,0
+1704,70,Dois anos,Fibra Óptica,90.34,0.014,0
+1705,25,Anual,Não,34.55,0.0211,0
+1706,31,Mensal,Fibra Óptica,95.57,0.94,0
+1707,62,Mensal,Fibra Óptica,101.17,0.8027,1
+1708,22,Mensal,Fibra Óptica,88.59,0.953,0
+1709,72,Mensal,Fibra Óptica,104.32,0.7315,1
+1710,27,Mensal,Fibra Óptica,81.93,0.931,1
+1711,53,Mensal,DSL,68.81,0.5563,1
+1712,42,Mensal,DSL,62.04,0.6422,0
+1713,56,Dois anos,Não,48.73,0.0025,0
+1714,64,Mensal,DSL,81.42,0.5034,0
+1715,12,Mensal,Não,30.91,0.6674,1
+1716,53,Mensal,Não,59.46,0.3641,1
+1717,31,Mensal,DSL,81.69,0.8326,1
+1718,25,Mensal,Fibra Óptica,106.34,0.9647,1
+1719,56,Mensal,Fibra Óptica,93.82,0.8187,1
+1720,28,Anual,Fibra Óptica,97.29,0.257,0
+1721,12,Mensal,DSL,56.1,0.8672,0
+1722,46,Mensal,Não,63.4,0.4693,0
+1723,69,Mensal,DSL,89.42,0.4934,0
+1724,46,Mensal,DSL,74.23,0.6677,1
+1725,23,Mensal,Não,55.5,0.6864,1
+1726,9,Mensal,DSL,50.49,0.8676,1
+1727,19,Mensal,Fibra Óptica,88.41,0.9588,1
+1728,42,Mensal,DSL,79.42,0.7349,1
+1729,20,Mensal,DSL,72.51,0.8702,1
+1730,54,Mensal,Não,61.25,0.3634,0
+1731,27,Anual,DSL,74.06,0.0836,0
+1732,10,Dois anos,Fibra Óptica,62.89,0.1133,0
+1733,47,Mensal,Não,56.68,0.4161,0
+1734,56,Mensal,Fibra Óptica,87.87,0.7955,1
+1735,65,Mensal,Fibra Óptica,106.42,0.8007,1
+1736,11,Mensal,DSL,72.76,0.9122,1
+1737,59,Dois anos,Fibra Óptica,93.83,0.0257,0
+1738,7,Mensal,Fibra Óptica,107.79,0.9854,1
+1739,68,Mensal,DSL,91.84,0.5205,1
+1740,41,Dois anos,DSL,45.86,0.0084,0
+1741,12,Anual,Fibra Óptica,69.82,0.2728,1
+1742,57,Anual,Fibra Óptica,88.82,0.065,0
+1743,59,Mensal,DSL,82.02,0.5667,0
+1744,45,Mensal,DSL,77.74,0.6971,0
+1745,33,Mensal,Fibra Óptica,89.83,0.925,1
+1746,44,Mensal,Fibra Óptica,100.27,0.9042,1
+1747,55,Mensal,DSL,71.05,0.5464,0
+1748,7,Mensal,Não,49.52,0.8025,1
+1749,1,Mensal,DSL,64.82,0.9323,1
+1750,42,Anual,DSL,79.74,0.0487,0
+1751,61,Anual,Fibra Óptica,91.33,0.0576,0
+1752,38,Mensal,Fibra Óptica,81.61,0.8876,1
+1753,2,Anual,Fibra Óptica,69.14,0.3735,0
+1754,2,Mensal,Fibra Óptica,102.95,0.987,1
+1755,44,Mensal,DSL,82.25,0.7299,0
+1756,56,Anual,Fibra Óptica,95.52,0.0794,0
+1757,39,Mensal,DSL,70.92,0.7213,0
+1758,16,Anual,DSL,61.74,0.1021,0
+1759,19,Dois anos,Fibra Óptica,58.48,0.0691,0
+1760,34,Mensal,Fibra Óptica,97.48,0.9343,1
+1761,10,Anual,DSL,64.0,0.1382,0
+1762,33,Mensal,DSL,84.87,0.8303,1
+1763,12,Mensal,Fibra Óptica,98.77,0.9769,1
+1764,49,Mensal,Fibra Óptica,94.2,0.8645,1
+1765,53,Anual,DSL,75.66,0.0265,0
+1766,63,Mensal,Fibra Óptica,105.66,0.8127,1
+1767,15,Mensal,Fibra Óptica,83.46,0.9614,1
+1768,57,Dois anos,DSL,76.57,0.0084,0
+1769,60,Mensal,Fibra Óptica,77.96,0.7148,1
+1770,16,Mensal,DSL,76.31,0.8993,0
+1771,64,Mensal,Fibra Óptica,93.17,0.7516,1
+1772,17,Anual,Não,42.56,0.0373,0
+1773,21,Mensal,DSL,62.47,0.8325,1
+1774,31,Mensal,DSL,66.05,0.7709,0
+1775,59,Mensal,Não,49.0,0.2484,0
+1776,27,Dois anos,Não,38.64,0.0079,0
+1777,59,Mensal,DSL,71.05,0.4986,1
+1778,52,Mensal,DSL,63.66,0.5363,1
+1779,42,Anual,DSL,87.81,0.0589,0
+1780,40,Dois anos,DSL,70.75,0.0163,0
+1781,36,Mensal,DSL,65.93,0.7252,1
+1782,33,Mensal,Fibra Óptica,86.52,0.919,1
+1783,23,Mensal,DSL,71.16,0.8488,1
+1784,44,Dois anos,Fibra Óptica,85.83,0.0424,0
+1785,4,Mensal,Fibra Óptica,75.87,0.9722,1
+1786,28,Anual,Fibra Óptica,76.32,0.1699,0
+1787,33,Dois anos,Fibra Óptica,86.58,0.0711,0
+1788,62,Anual,Fibra Óptica,113.46,0.092,0
+1789,65,Anual,DSL,80.28,0.0169,0
+1790,54,Mensal,DSL,78.04,0.6009,0
+1791,13,Mensal,DSL,58.32,0.8681,1
+1792,58,Mensal,DSL,84.0,0.5905,1
+1793,57,Mensal,Fibra Óptica,84.49,0.7731,1
+1794,72,Dois anos,DSL,79.87,0.0045,0
+1795,44,Anual,Fibra Óptica,84.31,0.1039,0
+1796,50,Anual,Fibra Óptica,80.37,0.0731,0
+1797,23,Mensal,Fibra Óptica,99.37,0.962,1
+1798,47,Anual,DSL,68.84,0.0297,1
+1799,37,Mensal,DSL,68.83,0.73,1
+1800,56,Mensal,Fibra Óptica,94.28,0.8204,1
